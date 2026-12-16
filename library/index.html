@@ -17,6 +17,7 @@
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="library.css" type="text/css">
+	<script src="https://kit.fontawesome.com/8feb19bbb5.js" crossorigin="anonymous"></script>
 
 	<!-- GOOGLE ANALYTICS -->
 	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-115799630-1"></script>
@@ -53,7 +54,7 @@
 			<li><button type="button" data-type="" aria-pressed="true">All</button></li>
 			<li><button type="button" data-type="Film" aria-pressed="false">Films</button></li>
 			<li><button type="button" data-type="Short Film" aria-pressed="false">Short Films</button></li>
-			<li><button type="button" data-type="Series" aria-pressed="false">Series</button></li>
+			<li><button type="button" data-type="Shows" aria-pressed="false">Shows</button></li>
 			<li><button type="button" data-type="Fiction" aria-pressed="false">Fiction</button></li>
 			<li><button type="button" data-type="Nonfiction" aria-pressed="false">Nonfiction</button></li>
 		</ul>
@@ -72,13 +73,13 @@
 			<label>Released
 				<select id="filter-year"><option value="">Any</option></select>
 			</label>
-			<label>Watched/Read
+			<label>Consumed
 				<select id="filter-consumed"><option value="">Any</option></select>
 			</label>
-			<label>Sort
+			<label><i class="fas fa-filter" aria-hidden="true"></i><span class="visually-hidden">Sort</span>
 				<select id="filter-sort">
 					<option value="rating">Rating</option>
-					<option value="recent">Recently watched/read</option>
+					<option value="recent">Recently consumed</option>
 					<option value="year">Release year</option>
 					<option value="title">Title</option>
 				</select>
