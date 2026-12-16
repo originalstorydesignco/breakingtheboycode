@@ -1,0 +1,27 @@
+name: Add covers and find shorts (TMDB)
+
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: 'Update Notion (leave unticked for a preview report)'
+        type: boolean
+        default: false
+
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Look up films and series on TMDB
+        run: node scripts/enrich-library.mjs
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
+          TMDB_TOKEN: ${{ secrets.TMDB_TOKEN }}
+          APPLY: ${{ inputs.apply }}
