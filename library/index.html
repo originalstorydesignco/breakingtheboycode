@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+	<title>Library - Breaking the Boy Code Podcast</title>
+	<meta name="description" content="Films, shows and books about boys and young men, rated by Breaking the Boy Code.">
+	<meta property="og:image" content="http://breakingtheboycode.com/img/films/stand-by-me.jpg" />
+
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<link rel="shortcut icon" type="image/x-icon" href="../img/favicon/favicon.ico">
+
+	<link rel="stylesheet" href="../assets/css/main.css" type="text/css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="library.css" type="text/css">
+
+	<!-- GOOGLE ANALYTICS -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-115799630-1"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'UA-115799630-1');
+	</script>
+
+</head>
+
+<body class="library">
+
+<!-- TOP -->
+
+<a name="top"></a>
+
+	<div class="box-opacity"><div class="box height-50 bg-black"><div class="box-center height-50">
+
+		<div class="page-top">
+			<h2 class="white"><a href="../">&larr; Breaking the Boy Code</a></h2>
+		</div>
+
+		<a href="../index.html"><img src="../img/logos/btbc-white-400-web.png" width="200" alt="Breaking the Boy Code"></a>
+
+	</div></div></div>
+
+<!-- FILTERS -->
+
+	<nav class="library-filters" aria-label="Filter the library">
+
+		<ul class="library-types" role="group" aria-label="Type">
+			<li><button type="button" data-type="" aria-pressed="true">All</button></li>
+			<li><button type="button" data-type="Film" aria-pressed="false">Films</button></li>
+			<li><button type="button" data-type="Short Film" aria-pressed="false">Short Films</button></li>
+			<li><button type="button" data-type="Series" aria-pressed="false">Series</button></li>
+			<li><button type="button" data-type="Fiction" aria-pressed="false">Fiction</button></li>
+			<li><button type="button" data-type="Nonfiction" aria-pressed="false">Nonfiction</button></li>
+		</ul>
+
+		<div class="library-selects">
+			<label>Rating
+				<select id="filter-rating">
+					<option value="">Any</option>
+					<option value="5">★★★★★</option>
+					<option value="4">★★★★</option>
+					<option value="3">★★★</option>
+					<option value="2">★★</option>
+					<option value="1">★</option>
+				</select>
+			</label>
+			<label>Released
+				<select id="filter-year"><option value="">Any</option></select>
+			</label>
+			<label>Watched/Read
+				<select id="filter-consumed"><option value="">Any</option></select>
+			</label>
+			<label>Sort
+				<select id="filter-sort">
+					<option value="rating">Rating</option>
+					<option value="recent">Recently watched/read</option>
+					<option value="year">Release year</option>
+					<option value="title">Title</option>
+				</select>
+			</label>
+		</div>
+
+		<p class="library-count" id="library-count" aria-live="polite"></p>
+
+	</nav>
+
+<!-- GRID -->
+
+	<main class="library-grid" id="library-grid"></main>
+
+	<p class="library-empty" id="library-empty" hidden>Nothing matches those filters.</p>
+
+<!-- FOOTER -->
+
+	<div class="box-opacity"><div class="box height-30 bg-black"><div class="box-center height-30">
+		<h2 class="white text-align-center margin-bottom-2rem"><a href="#top" class="no-hover">Back to Top</a></h2>
+		<a href="http://jonathonreed.com/design"><img src="../img/logos/osd-100-web.png" width="50" class="osd" alt="Original Story Design Co."></a>
+	</div></div></div>
+
+<script src="library.js"></script>
+
+</body>
+
+</html>
