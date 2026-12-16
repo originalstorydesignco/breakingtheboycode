@@ -55,6 +55,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/mYtqgWCJiXpDeZwjVcC3OQGD8IR.jpg"
 		},
 		{
+			"title": "BoyMom: Reimagining Boyhood in the Age of Impossible Masculinity",
+			"type": "Nonfiction",
+			"year": 2024,
+			"rating": 5,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/71SFckYEusL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Capernaum",
 			"type": "Film",
 			"year": 2018,
@@ -98,6 +107,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/dlMNnWs7Mz8Nk5AC447Ew1tD5pn.jpg"
+		},
+		{
+			"title": "Crooked Kingdom",
+			"type": "Fiction",
+			"year": 2015,
+			"rating": 5,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/91JLRCeFvfL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "Fauve",
@@ -242,6 +260,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/f8bO0eTirw2w20FEOYzijqOueoz.jpg"
+		},
+		{
+			"title": "Six of Crows",
+			"type": "Fiction",
+			"year": 2015,
+			"rating": 5,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/91lEfapj55L._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "Sovereign",
@@ -440,6 +467,15 @@
 			"consumed": "2026-05-22",
 			"consumedYear": 2026,
 			"cover": "https://image.tmdb.org/t/p/w780/gGYGRTLtHXVVasRM2h2SlHeflUm.jpg"
+		},
+		{
+			"title": "Avatar: The Last Airbender",
+			"type": "Show",
+			"year": 2005,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://image.tmdb.org/t/p/w500/yaGt4GIutpbXHsv48tWceWg6s56.jpg"
 		},
 		{
 			"title": "Balloon",
@@ -685,6 +721,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/jzA2HMk8irMoijFn8zWKdfYB7yO.jpg"
 		},
 		{
+			"title": "Freaks and Geeks",
+			"type": "Show",
+			"year": 1999,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://image.tmdb.org/t/p/w500/tPqV63zcW6ZV0Hd48DMGb5UzQIG.jpg"
+		},
+		{
 			"title": "Giant Little Ones",
 			"type": "Film",
 			"year": 2018,
@@ -773,6 +818,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/hkmz9rxgcweizXNElozGeKwmAJE.jpg"
+		},
+		{
+			"title": "I’ll Give You the Sun",
+			"type": "Fiction",
+			"year": 2014,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPNHBpfkyHPheKSTvAwvKnflbdD82kpIrRWL54jYXWUvW3zmf_wCjQJ2RW&s=10"
 		},
 		{
 			"title": "I'm Never Afraid!",
@@ -1108,6 +1162,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/y5d2419yYqmKKO5dXqVUD0Zp95H.jpg"
 		},
 		{
+			"title": "Stranger Things",
+			"type": "Show",
+			"year": 2016,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg"
+		},
+		{
 			"title": "Summerhood",
 			"type": "Film",
 			"year": 2008,
@@ -1115,6 +1178,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/jDglywwlsmkNULhoY0yzLX5U88V.jpg"
+		},
+		{
+			"title": "Swagger",
+			"type": "Show",
+			"year": 2021,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://image.tmdb.org/t/p/w500/nASkt8izgpR4toMYgiAnxfjWcE2.jpg"
 		},
 		{
 			"title": "The Altar Boys",
@@ -1151,6 +1223,15 @@
 			"consumed": "2026-09-05",
 			"consumedYear": 2026,
 			"cover": "https://image.tmdb.org/t/p/w780/iK46b6jYIKvaakp7qKt0BKexN53.jpg"
+		},
+		{
+			"title": "The Long Walk",
+			"type": "Fiction",
+			"year": 1979,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/913EVC8lduL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "The Old Young Crow",
@@ -1270,6 +1351,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/AkhxmI9uU5DuwArdUCudR3zyTQK.jpg"
 		},
 		{
+			"title": "Us Kids Know",
+			"type": "Fiction",
+			"year": 2017,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81GQruyACuL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Waking Up in Vegas",
 			"type": "Short Film",
 			"year": 2023,
@@ -1295,6 +1385,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/5piSUNWTlADMzGvRPOVnhdIctCT.jpg"
+		},
+		{
+			"title": "Where the World Ends",
+			"type": "Fiction",
+			"year": 2017,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81is-1PwZHL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "Wild Beasts",
@@ -1367,6 +1466,15 @@
 			"consumed": "2026-06-28",
 			"consumedYear": 2026,
 			"cover": "https://image.tmdb.org/t/p/w780/kjVPBXfo7frULyUzQ8NRPAflP8G.jpg"
+		},
+		{
+			"title": "A Knight of the Seven Kingdoms",
+			"type": "Show",
+			"year": 2026,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://image.tmdb.org/t/p/w500/k8yARbD9iYn2nRX2HvsopfKDN2r.jpg"
 		},
 		{
 			"title": "A Little Closer",
@@ -2476,6 +2584,15 @@
 			"cover": "https://a.ltrbxd.com/resized/film-poster/3/1/3/5/5/31355-paris-is-burning-0-2000-0-3000-crop.jpg?v=5f4fd6ecd0"
 		},
 		{
+			"title": "Percy Jackson and the Olympians",
+			"type": "Show",
+			"year": 2023,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg"
+		},
+		{
 			"title": "Peter's Room",
 			"type": "Short Film",
 			"year": 2010,
@@ -2636,6 +2753,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/lpkEDbomA3ZhcVJxpuiTiGFk3jt.jpg"
+		},
+		{
+			"title": "Sex Education",
+			"type": "Show",
+			"year": 2019,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://image.tmdb.org/t/p/w500/bc3bmTdnoKcRuO9xdQKgAbB7Y9Z.jpg"
 		},
 		{
 			"title": "She's a Fox",
@@ -2834,6 +2960,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/pmUJCWMppY5k60EzASkourvAOhQ.jpg"
+		},
+		{
+			"title": "Sweet Tooth",
+			"type": "Show",
+			"year": 2021,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://image.tmdb.org/t/p/w500/rgMfhcrVZjuy5b7Pn0KzCRCEnMX.jpg"
 		},
 		{
 			"title": "Swipe",
@@ -3853,6 +3988,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/bglsb5I1gnDIkfM9ZHBcYbDXY5E.jpg"
 		},
 		{
+			"title": "Everything Sucks!",
+			"type": "Show",
+			"year": 2018,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://image.tmdb.org/t/p/w500/t1u1Ff43QnMCecao2lzx5wpR7Xg.jpg"
+		},
+		{
 			"title": "Fabrizio’s Initiation",
 			"type": "Short Film",
 			"year": 2015,
@@ -3968,6 +4112,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/kfv1UZQaAkCy4SwgO6Jd8C9UMaR.jpg"
+		},
+		{
+			"title": "Heartstopper",
+			"type": "Show",
+			"year": 2022,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://image.tmdb.org/t/p/w500/wJJt1HG62h3WoGnLcRIbO2nNNkg.jpg"
 		},
 		{
 			"title": "Help Me To Remember",
