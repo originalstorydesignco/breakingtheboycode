@@ -10,6 +10,16 @@
 	var yearSel = document.getElementById('filter-year');
 	var consumedSel = document.getElementById('filter-consumed');
 	var sortSel = document.getElementById('filter-sort');
+	var curatedEl = document.getElementById('library-curated');
+
+	// Where each type's hand-picked list lives
+	var CURATED = {
+		'Film': '../films/',
+		'Short Film': '../films/',
+		'Show': '../films/',
+		'Fiction': '../books/',
+		'Nonfiction': 'https://nextgenmen.ca/library'
+	};
 
 	var TYPE_ORDER = ['Film', 'Short Film', 'Show', 'Fiction', 'Nonfiction'];
 	var items = [];
@@ -127,6 +137,9 @@
 		yearSel.value = state.year;
 		consumedSel.value = state.consumed;
 		sortSel.value = state.sort;
+		var curated = CURATED[state.type];
+		curatedEl.hidden = !curated;
+		if (curated) curatedEl.href = curated;
 	}
 
 	function update() {

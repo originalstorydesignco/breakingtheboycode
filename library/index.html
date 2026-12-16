@@ -50,14 +50,23 @@
 
 	<nav class="library-filters" aria-label="Filter the library">
 
-		<ul class="library-types" role="group" aria-label="Type">
-			<li><button type="button" data-type="" aria-pressed="true">All</button></li>
-			<li><button type="button" data-type="Film" aria-pressed="false">Films</button></li>
-			<li><button type="button" data-type="Short Film" aria-pressed="false">Short Films</button></li>
-			<li><button type="button" data-type="Show" aria-pressed="false">Shows</button></li>
-			<li><button type="button" data-type="Fiction" aria-pressed="false">Fiction</button></li>
-			<li><button type="button" data-type="Nonfiction" aria-pressed="false">Nonfiction</button></li>
-		</ul>
+		<div class="library-row">
+
+			<ul class="library-types" role="group" aria-label="Type">
+				<li><button type="button" data-type="" aria-pressed="true">All</button></li>
+				<li><button type="button" data-type="Film" aria-pressed="false">Films</button></li>
+				<li><button type="button" data-type="Short Film" aria-pressed="false">Short Films</button></li>
+				<li><button type="button" data-type="Show" aria-pressed="false">Shows</button></li>
+				<li><button type="button" data-type="Fiction" aria-pressed="false">Fiction</button></li>
+				<li><button type="button" data-type="Nonfiction" aria-pressed="false">Nonfiction</button></li>
+			</ul>
+
+			<div class="library-right">
+				<p class="library-count" id="library-count" aria-live="polite"></p>
+				<a class="library-curated" id="library-curated" href="#" hidden>Curated Collection &rarr;</a>
+			</div>
+
+		</div>
 
 		<div class="library-selects">
 			<label>Rating
@@ -85,8 +94,6 @@
 				</select>
 			</label>
 		</div>
-
-		<p class="library-count" id="library-count" aria-live="polite"></p>
 
 	</nav>
 

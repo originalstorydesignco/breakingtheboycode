@@ -105,8 +105,42 @@ body.library {
 				border-color: #fd6b35;
 			}
 
+	.library-row {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.75rem 2rem;
+		width: 100%;
+	}
+
+	.library-right {
+		display: flex;
+		align-items: center;
+		gap: 1.25rem;
+	}
+
+	.library-curated {
+		color: #fd6b35;
+		font-size: 0.75rem;
+		font-weight: 800;
+		text-transform: uppercase;
+		letter-spacing: 0.1rem;
+		text-decoration: none;
+		white-space: nowrap;
+		transition: opacity 0.1s ease;
+	}
+
+		.library-curated:hover {
+			opacity: 0.7;
+		}
+
+		.library-curated[hidden] {
+			display: none;
+		}
+
 	.library-count {
-		margin: 0 0 0 auto;
+		margin: 0;
 		color: #7A8D8C;
 		font-size: 0.75rem;
 		font-weight: 700;
@@ -116,8 +150,11 @@ body.library {
 	}
 
 	@media screen and (max-width: 60em) {
+		.library-right {
+			margin-left: 0;
+		}
+
 		.library-count {
-			margin: 0;
 			text-align: left;
 		}
 	}
