@@ -1090,3 +1090,22 @@ span.white {
 			ul.padding-2rem li:last-child {
 				padding-right: 0rem;
 			}
+/* HOVER TRANSITIONS — a gentle fade on every hover effect, no movement */
+
+	a,
+	span.highlight,
+	img.osd,
+	.box-opacity,
+	.box-overlay,
+	.grid-item,
+	.social-youtube,
+	.social-vimeo,
+	#mc_embed_signup input.button {
+		transition: opacity 0.3s ease, color 0.3s ease, background-color 0.3s ease;
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		*, *:before, *:after {
+			transition: none !important;
+		}
+	}

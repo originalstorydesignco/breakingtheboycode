@@ -39,6 +39,7 @@ body.library {
 			text-transform: uppercase;
 			letter-spacing: 0.1rem;
 			cursor: pointer;
+			transition: color 0.3s ease, border-color 0.3s ease;
 		}
 
 			.library-types button:hover {
@@ -96,6 +97,7 @@ body.library {
 			-webkit-appearance: none;
 			appearance: none;
 			cursor: pointer;
+			transition: border-color 0.3s ease;
 		}
 
 			.library-selects select:focus {
@@ -178,6 +180,7 @@ body.library {
 			width: 100%;
 			height: 100%;
 			object-fit: cover;
+			transition: filter 0.3s ease;
 		}
 
 		/* No cover: show the title on the brand colour */
@@ -208,6 +211,7 @@ body.library {
 			background: rgba(21,21,21,0.85);
 			text-align: center;
 			opacity: 0;
+			transition: opacity 0.3s ease;
 			pointer-events: none;
 		}
 
