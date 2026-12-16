@@ -88,7 +88,7 @@
 			"rating": 5,
 			"consumed": "",
 			"consumedYear": null,
-			"cover": "https://image.tmdb.org/t/p/w780/j732HPX0HSPcYvKURAIIS5Ppvk1.jpg"
+			"cover": "https://a.ltrbxd.com/resized/film-poster/4/8/1/2/3/7/481237-charm-city-kings-0-2000-0-3000-crop.jpg?v=9c2a791981"
 		},
 		{
 			"title": "Close",
@@ -262,13 +262,13 @@
 			"cover": "https://image.tmdb.org/t/p/w780/vz0w9BSehcqjDcJOjRaCk7fgJe7.jpg"
 		},
 		{
-			"title": "Stand By Me",
-			"type": "Film",
-			"year": 1986,
+			"title": "The Burn Journals",
+			"type": "Fiction",
+			"year": 2004,
 			"rating": 5,
-			"consumed": "2026-12-15",
+			"consumed": "2026-12-13",
 			"consumedYear": 2026,
-			"cover": "https://a.ltrbxd.com/resized/film-poster/5/1/8/2/1/51821-stand-by-me-0-2000-0-3000-crop.jpg?v=b3163b5def"
+			"cover": "https://m.media-amazon.com/images/I/61JPfYbZwZL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "The Impossible",
@@ -349,7 +349,7 @@
 			"rating": 5,
 			"consumed": "2026-02-15",
 			"consumedYear": 2026,
-			"cover": "https://image.tmdb.org/t/p/w780/7fn624j5lj3xTme2SgiLCeuedmO.jpg"
+			"cover": "https://a.ltrbxd.com/resized/sm/upload/cl/dn/kr/f1/4C9LHDxMsoYI0S3iMPZdm3Oevwo-0-2000-0-3000-crop.jpg?v=d13ea36528"
 		},
 		{
 			"title": "Young Hearts",
@@ -412,7 +412,7 @@
 			"rating": 4,
 			"consumed": "",
 			"consumedYear": null,
-			"cover": "https://image.tmdb.org/t/p/w780/s7WInfX0FzBcTH8EUMMJSnX1EZd.jpg"
+			"cover": "https://a.ltrbxd.com/resized/film-poster/3/5/9/6/8/9/359689-aftermath-0-2000-0-3000-crop.jpg?v=f770e3c95e"
 		},
 		{
 			"title": "Agoge",
@@ -745,7 +745,7 @@
 			"rating": 4,
 			"consumed": "",
 			"consumedYear": null,
-			"cover": "https://image.tmdb.org/t/p/w780/mPuaHaczkoJDzlYD9GyXiDjMXig.jpg"
+			"cover": "https://a.ltrbxd.com/resized/film-poster/5/0/5/7/7/7/505777-hidden-0-2000-0-3000-crop.jpg?v=c6fe1da417"
 		},
 		{
 			"title": "Honey Boy",
@@ -790,7 +790,7 @@
 			"rating": 4,
 			"consumed": "",
 			"consumedYear": null,
-			"cover": "https://image.tmdb.org/t/p/w780/zcfx1BsFvgGXhHdNRkGp3DAx1AG.jpg"
+			"cover": "https://a.ltrbxd.com/resized/film-poster/9/7/7/8/2/8/977828-invincible-0-2000-0-3000-crop.jpg?v=bcccddc884"
 		},
 		{
 			"title": "Isle of Dogs",
@@ -916,7 +916,7 @@
 			"rating": 4,
 			"consumed": "",
 			"consumedYear": null,
-			"cover": "https://image.tmdb.org/t/p/w780/7qq4sxYj59Aq6wmnnIlot5iXaux.jpg"
+			"cover": "https://a.ltrbxd.com/resized/sm/upload/3a/oi/53/m2/oKxEmtUvdAszFpXQCnp0Ei47j70-0-2000-0-3000-crop.jpg?v=c14ddfc088"
 		},
 		{
 			"title": "Man of the Harvest",
@@ -1091,12 +1091,12 @@
 		},
 		{
 			"title": "Soft",
-			"type": "Short Film",
+			"type": "Film",
 			"year": 2022,
 			"rating": 4,
 			"consumed": "",
 			"consumedYear": null,
-			"cover": "https://image.tmdb.org/t/p/w780/qkiaK933fdMuxpCiLX65KaEOLP3.jpg"
+			"cover": "https://a.ltrbxd.com/resized/film-poster/8/8/0/2/7/7/880277-soft-0-2000-0-3000-crop.jpg?v=28c325a0cd"
 		},
 		{
 			"title": "Stolen Days",
@@ -2324,7 +2324,7 @@
 		},
 		{
 			"title": "Mutants",
-			"type": "Film",
+			"type": "Short Film",
 			"year": 2016,
 			"rating": 3,
 			"consumed": "",
@@ -2599,7 +2599,7 @@
 			"rating": 3,
 			"consumed": "2026-04-01",
 			"consumedYear": 2026,
-			"cover": "https://image.tmdb.org/t/p/w780/nmnBzQdygMMsWYjjDX050lPzok5.jpg"
+			"cover": "https://a.ltrbxd.com/resized/film-poster/7/2/3/3/9/2/723392-run-0-2000-0-3000-crop.jpg?v=4cc559ced8"
 		},
 		{
 			"title": "Run/On",
@@ -3521,7 +3521,7 @@
 		},
 		{
 			"title": "Adoration",
-			"type": "Short Film",
+			"type": "Film",
 			"year": 2019,
 			"rating": 2,
 			"consumed": "2026-07-04",
@@ -3647,7 +3647,7 @@
 		},
 		{
 			"title": "Better Watch Out",
-			"type": "Short Film",
+			"type": "Film",
 			"year": 2016,
 			"rating": 2,
 			"consumed": "",
@@ -3818,12 +3818,12 @@
 		},
 		{
 			"title": "Dust",
-			"type": "Film",
+			"type": "Short Film",
 			"year": 2017,
 			"rating": 2,
 			"consumed": "2026-07-10",
 			"consumedYear": 2026,
-			"cover": "https://image.tmdb.org/t/p/w780/v70mmfLqDtEE94gujYIjdyT23I4.jpg"
+			"cover": "https://m.media-amazon.com/images/M/MV5BZjRmNDhmNDgtN2U3ZC00NDZjLWJhYjEtZmEzYmY1ODI2NGZlXkEyXkFqcGc@._V1_.jpg"
 		},
 		{
 			"title": "Einstein-Rosen",
@@ -4340,12 +4340,12 @@
 		},
 		{
 			"title": "Moving",
-			"type": "Film",
+			"type": "Short Film",
 			"year": 2025,
 			"rating": 2,
 			"consumed": "2026-09-06",
 			"consumedYear": 2026,
-			"cover": "https://image.tmdb.org/t/p/w780/n8gIzgp5uPC3l94zVlAmy4wuVZS.jpg"
+			"cover": "https://a.ltrbxd.com/resized/film-poster/1/3/8/9/2/7/8/1389278-moving-1-0-2000-0-3000-crop.jpg?v=ff669d5837"
 		},
 		{
 			"title": "My Boy",
@@ -5042,7 +5042,7 @@
 		},
 		{
 			"title": "Boy-Razor",
-			"type": "Film",
+			"type": "Short Film",
 			"year": 2015,
 			"rating": 1,
 			"consumed": "",
@@ -5141,7 +5141,7 @@
 		},
 		{
 			"title": "Marilena from P7",
-			"type": "Film",
+			"type": "Short Film",
 			"year": 2006,
 			"rating": 1,
 			"consumed": "2026-06-15",
@@ -5236,7 +5236,7 @@
 			"rating": 1,
 			"consumed": "2026-07-19",
 			"consumedYear": 2026,
-			"cover": "https://image.tmdb.org/t/p/w780/jjqnutvJZ166hNnDla4roVax9V.jpg"
+			"cover": "https://a.ltrbxd.com/resized/film-poster/6/1/3/9/9/4/613994-the-race-0-2000-0-3000-crop.jpg?v=dea74d7cae"
 		},
 		{
 			"title": "The Shower",
