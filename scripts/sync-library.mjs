@@ -76,7 +76,7 @@ function toItem(page) {
 	const consumed = p[PROPS.consumed]?.date?.start || '';
 	return {
 		title,
-		type: (p[PROPS.type]?.select?.name || '').replace(/^Series$/, 'Shows'),
+		type: (p[PROPS.type]?.select?.name || '').replace(/^(Series|Shows)$/, 'Show'),
 		year: p[PROPS.year]?.number || null,
 		rating: (ratingName.match(/★/g) || []).length || null,
 		consumed: consumed.slice(0, 10),

@@ -115,14 +115,14 @@ const counts = { covers: 0, shorts: 0, notFound: 0, checks: 0 };
 for (const page of await allEntries()) {
 	const p = page.properties;
 	const title = text(p[PROPS.title]);
-	const type = (p[PROPS.type]?.select?.name || '').replace(/^Series$/, 'Shows');
+	const type = (p[PROPS.type]?.select?.name || '').replace(/^(Series|Shows)$/, 'Show');
 	const year = p[PROPS.year]?.number || null;
 	const hasCover = (p[PROPS.cover]?.files || []).length > 0;
-	if (!title || !['Film', 'Short Film', 'Shows'].includes(type)) continue; // books are skipped
+	if (!title || !['Film', 'Short Film', 'Show'].includes(type)) continue; // books are skipped
 
 	let match = null;
 	try {
-		match = type === 'Shows' ? await findSeries(title, year) : await findMovie(title, year);
+		match = type === 'Show' ? await findSeries(title, year) : await findMovie(title, year);
 	} catch (e) {
 		report.push([title, year, type, '—', '', 'Lookup error: ' + e.message.slice(0, 80)]);
 		continue;
@@ -134,7 +134,7 @@ for (const page of await allEntries()) {
 		continue;
 	}
 
-	const runtime = type === 'Shows' ? null : match.runtime || null;
+	const runtime = type === 'Show' ? null : match.runtime || null;
 	const poster = match.poster_path ? `https://image.tmdb.org/t/p/w780${match.poster_path}` : '';
 	const matchYear = (match.release_date || match.first_air_date || '').slice(0, 4);
 	const matchName = match.title || match.name;

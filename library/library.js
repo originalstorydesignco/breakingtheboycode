@@ -11,7 +11,7 @@
 	var consumedSel = document.getElementById('filter-consumed');
 	var sortSel = document.getElementById('filter-sort');
 
-	var TYPE_ORDER = ['Film', 'Short Film', 'Shows', 'Fiction', 'Nonfiction'];
+	var TYPE_ORDER = ['Film', 'Short Film', 'Show', 'Fiction', 'Nonfiction'];
 	var items = [];
 	var state = { type: '', rating: '', year: '', consumed: '', sort: 'rating' };
 
@@ -147,7 +147,7 @@
 		.then(function (r) { return r.json(); })
 		.then(function (data) {
 			items = (data.items || []).map(function (i) {
-				if (i.type === 'Series') i.type = 'Shows'; // older entries
+				if (i.type === 'Series' || i.type === 'Shows') i.type = 'Show'; // older names
 				return i;
 			});
 			fillSelect(yearSel, uniqueDesc('year'));
