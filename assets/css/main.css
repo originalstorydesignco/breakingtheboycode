@@ -1101,7 +1101,7 @@ span.white {
 	.social-youtube,
 	.social-vimeo,
 	#mc_embed_signup input.button {
-		transition: opacity 0.3s ease, color 0.3s ease, background-color 0.3s ease;
+		transition: opacity 0.1s ease, color 0.1s ease, background-color 0.1s ease;
 	}
 
 	@media (prefers-reduced-motion: reduce) {
