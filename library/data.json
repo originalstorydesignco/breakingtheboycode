@@ -298,6 +298,15 @@
 			"cover": "https://m.media-amazon.com/images/I/61JPfYbZwZL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
+			"title": "The Catcher in the Rye",
+			"type": "Fiction",
+			"year": 1951,
+			"rating": 5,
+			"consumed": "2026-12-20",
+			"consumedYear": 2026,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_d22f6ad1-2071-4018-89b7-52f9cc876d0d.jpg?v=1775574993"
+		},
+		{
 			"title": "The Impossible",
 			"type": "Film",
 			"year": 2012,
@@ -494,6 +503,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/c0cY4fd9nOWFucuRg1Jes2Y4Lta.jpg"
+		},
+		{
+			"title": "Barely Missing Everything",
+			"type": "Fiction",
+			"year": 2019,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781534404465/barely-missing-everything-9781534404465_hr.jpg"
 		},
 		{
 			"title": "Beautiful Boy",
@@ -737,6 +755,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/j4U3nFK1JcvfCm9SyBta2g0eTwU.jpg"
+		},
+		{
+			"title": "Golden Son",
+			"type": "Fiction",
+			"year": 2015,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81RlCNkuKhL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "Goodnight Mommy",
@@ -1027,6 +1054,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/y4SXcbNl6CEF2t36icuzuBioj7K.jpg"
 		},
 		{
+			"title": "Morning Star",
+			"type": "Fiction",
+			"year": 2016,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81WazMIK1GL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Mud Crab",
 			"type": "Short Film",
 			"year": 2022,
@@ -1079,6 +1115,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/dCcfr7G4rumP16uoBJZbhN3YAkv.jpg"
+		},
+		{
+			"title": "Red Rising",
+			"type": "Fiction",
+			"year": 2014,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81wGzzxqHSL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "Responsible Child",
@@ -2078,6 +2123,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/8Gu30dMoeLhz7fulx1uohyIOlqT.jpg"
+		},
+		{
+			"title": "Icarus",
+			"type": "Fiction",
+			"year": 2024,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/71jM-fJIo8L._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "Incel",
@@ -3250,6 +3304,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/reMosvnsgjXk1fU40KYx5vKjzGS.jpg"
 		},
 		{
+			"title": "The Other Boy",
+			"type": "Fiction",
+			"year": 2016,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/712Be29ex-L._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "The Outsiders",
 			"type": "Film",
 			"year": 1983,
@@ -3275,6 +3338,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/lBYOKAMcxIvuk9s9hMuecB9dPBV.jpg"
+		},
+		{
+			"title": "The Rest of Us Just Live Here",
+			"type": "Fiction",
+			"year": 2015,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_af4d8202-87c8-4f93-9ea6-3d3bbc410f55.jpg?v=1781417237"
 		},
 		{
 			"title": "The Rifle, The Jackal, The Wolf and The Boy",
@@ -4150,6 +4222,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/s6T399aAmPNQEK8Uf4MImlQdiil.jpg"
 		},
 		{
+			"title": "Hold",
+			"type": "Fiction",
+			"year": 2016,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/814bETcTClL._UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "I Declare War",
 			"type": "Film",
 			"year": 2012,
@@ -4708,6 +4789,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/64B4iGhwFB72QJpRPggi2aCciOK.jpg"
 		},
 		{
+			"title": "Somewhere Beyond the Sea",
+			"type": "Fiction",
+			"year": 2024,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81-ngaVwLrL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Sounds of Nature",
 			"type": "Short Film",
 			"year": 2013,
@@ -4861,6 +4951,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/yk0XkUc3kz6Mrnk9y7o7weSOpO0.jpg"
 		},
 		{
+			"title": "The Extraordinaries",
+			"type": "Fiction",
+			"year": 2020,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_f0a75b3c-8c2a-4778-acc2-e3b1782f57ca.jpg?v=1763544917"
+		},
+		{
 			"title": "The Heart Is Deceitful Above All Things",
 			"type": "Film",
 			"year": 2004,
@@ -4868,6 +4967,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/gf5wCcEvCPhpLFZkY68aLzMNAfC.jpg"
+		},
+		{
+			"title": "The House in the Cerulean Sea",
+			"type": "Fiction",
+			"year": 2020,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_1a3f39b7-db59-490b-b659-cd4a60401196.jpg?v=1757133957"
 		},
 		{
 			"title": "The Interrogation of Michael Crowe",
@@ -4940,6 +5048,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/yOrU0hTfTQcIvh0gLJNmHgeCBzs.jpg"
+		},
+		{
+			"title": "The Strange Fascinations of Noah Hypnotik",
+			"type": "Fiction",
+			"year": 2018,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1505394684i/30734631.jpg"
 		},
 		{
 			"title": "The T3st",
@@ -5149,6 +5266,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/duU7T7XFxWIuYOigXOHl16mFV8i.jpg"
 		},
 		{
+			"title": "Ziggy, Stardust and Me",
+			"type": "Fiction",
+			"year": 2019,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/91csjszH2QL._UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "A Boy’s Fear",
 			"type": "Short Film",
 			"year": 2018,
@@ -5327,6 +5453,15 @@
 			"consumed": "2026-03-26",
 			"consumedYear": 2026,
 			"cover": "https://image.tmdb.org/t/p/w780/wl9tDRDOdelaxhdv8tbueGizNr1.jpg"
+		},
+		{
+			"title": "Release",
+			"type": "Fiction",
+			"year": 2017,
+			"rating": 1,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1529878840i/38724866.jpg"
 		},
 		{
 			"title": "Thawing Out",
