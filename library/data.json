@@ -25,7 +25,7 @@
 			"rating": 5,
 			"consumed": "",
 			"consumedYear": null,
-			"cover": "https://image.tmdb.org/t/p/w780/jWTvQoeXhEGHdr9j18b7GIOBjb8.jpg"
+			"cover": "https://www.indiewire.com/wp-content/uploads/2016/09/american-male-still-1-4-copy.jpg"
 		},
 		{
 			"title": "And Then I Go",
@@ -70,7 +70,7 @@
 			"rating": 5,
 			"consumed": "",
 			"consumedYear": null,
-			"cover": "https://image.tmdb.org/t/p/w780/mFnfTVADj8yOxwzprYOmTPselk8.jpg"
+			"cover": "https://m.media-amazon.com/images/M/MV5BNDg0NWRhMjYtYTMxMy00MTMwLWI5MGYtMTQwY2FjZTE1MTI4XkEyXkFqcGc@._V1_.jpg"
 		},
 		{
 			"title": "Champ",
@@ -331,7 +331,7 @@
 			"rating": 5,
 			"consumed": "",
 			"consumedYear": null,
-			"cover": "https://image.tmdb.org/t/p/w780/bbeS9X3xTHrziocOov750LoWmvo.jpg"
+			"cover": "https://external-preview.redd.it/first-poster-for-drama-thriller-the-strange-ones-starring-v0-nMoDEWeTIx-5IQtJ3LXXB7fnQUcfaU-KyUzYuSZaCOU.jpg?auto=webp&s=058ac9c26738d26774cea1619bc6c4dc1243cb31"
 		},
 		{
 			"title": "Tomboy",
@@ -853,7 +853,7 @@
 			"rating": 4,
 			"consumed": "",
 			"consumedYear": null,
-			"cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPNHBpfkyHPheKSTvAwvKnflbdD82kpIrRWL54jYXWUvW3zmf_wCjQJ2RW&s=10"
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_2a27bbb6-dbbb-4622-8d02-734484c567bc.jpg?v=1757452041"
 		},
 		{
 			"title": "I'm Never Afraid!",
@@ -1351,6 +1351,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/l8cwuB5WJSoj4uMAsnzuHBOMaSJ.jpg"
 		},
 		{
+			"title": "The Whispers",
+			"type": "Fiction",
+			"year": 2019,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_69bf0fb3-b7af-4fe4-821b-7d4225e70b01.jpg?v=1763679150"
+		},
+		{
 			"title": "These Things Take Time",
 			"type": "Short Film",
 			"year": 2018,
@@ -1627,7 +1636,7 @@
 			"rating": 3,
 			"consumed": "",
 			"consumedYear": null,
-			"cover": "https://image.tmdb.org/t/p/w780/fMVm4iKiu8M2AEgBNsnkIS71iwx.jpg"
+			"cover": "https://m.media-amazon.com/images/M/MV5BMmM5Y2FkNmYtNWZjMi00MjhmLWE1MTgtY2U2NzZiMTQ3Y2NkXkEyXkFqcGc@._V1_.jpg"
 		},
 		{
 			"title": "Benny's Gym",
@@ -2428,7 +2437,7 @@
 			"rating": 3,
 			"consumed": "",
 			"consumedYear": null,
-			"cover": "https://image.tmdb.org/t/p/w780/58IALeRSjaHHKZJHqsqfQm1bDd0.jpg"
+			"cover": "https://m.media-amazon.com/images/M/MV5BYmRlNjUyN2MtOTYxYy00N2I5LWFlNjEtNzdiZWY5NjlkMDYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
 		},
 		{
 			"title": "Microbe and Gasoline",
@@ -2473,7 +2482,7 @@
 			"rating": 3,
 			"consumed": "2026-02-21",
 			"consumedYear": 2026,
-			"cover": "https://image.tmdb.org/t/p/w780/fAzJIF0NbGKfsNdrUICYfFUTBuo.jpg"
+			"cover": "https://m.media-amazon.com/images/M/MV5BOTk4YTgyZDUtYTIyYS00MzMxLThhNTItMzM0NTdkN2VkYjYzXkEyXkFqcGc@._V1_.jpg"
 		},
 		{
 			"title": "Mowgli: Legend of the Jungle",
@@ -3346,7 +3355,7 @@
 			"rating": 3,
 			"consumed": "",
 			"consumedYear": null,
-			"cover": "https://www.indigo.ca/cdn/shop/files/1_af4d8202-87c8-4f93-9ea6-3d3bbc410f55.jpg?v=1781417237"
+			"cover": "https://m.media-amazon.com/images/I/61enInpRVxL._AC_UF894,1000_QL80_.jpg"
 		},
 		{
 			"title": "The Rifle, The Jackal, The Wolf and The Boy",
@@ -3719,7 +3728,7 @@
 		},
 		{
 			"title": "Abe",
-			"type": "Short Film",
+			"type": "Film",
 			"year": 2019,
 			"rating": 2,
 			"consumed": "",
@@ -3899,12 +3908,12 @@
 		},
 		{
 			"title": "Breath",
-			"type": "Film",
+			"type": "Short Film",
 			"year": 2007,
 			"rating": 2,
 			"consumed": "",
 			"consumedYear": null,
-			"cover": "https://image.tmdb.org/t/p/w780/uDkDzSUluhC3ONk25VbaVaqe8kH.jpg"
+			"cover": "https://m.media-amazon.com/images/M/MV5BZDUwMTg1MmYtMTMwOS00ZTJhLWE2YjgtZDY5NzNhNzVjOGQ5XkEyXkFqcGc@._V1_.jpg"
 		},
 		{
 			"title": "Breathe",
@@ -5041,6 +5050,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/j1fH4IYbCDnlWkz2n6gl4RnOZhO.jpg"
 		},
 		{
+			"title": "The Past and Other Things That Should Stay Buried",
+			"type": "Fiction",
+			"year": 2019,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81pGiKqMFcL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "The Perfect Gooseys",
 			"type": "Short Film",
 			"year": 2002,
@@ -5056,7 +5074,7 @@
 			"rating": 2,
 			"consumed": "",
 			"consumedYear": null,
-			"cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1505394684i/30734631.jpg"
+			"cover": "https://m.media-amazon.com/images/I/81yyxwJmiQL._UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "The T3st",
@@ -5543,6 +5561,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://a.ltrbxd.com/resized/film-poster/3/8/3/1/4/4/383144-the-swimmer-0-2000-0-3000-crop.jpg?v=085cb391f3"
+		},
+		{
+			"title": "We Are Totally Normal",
+			"type": "Fiction",
+			"year": 2020,
+			"rating": 1,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/811qIKcjbXL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "Wildflowers",
