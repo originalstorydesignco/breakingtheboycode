@@ -289,6 +289,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/vz0w9BSehcqjDcJOjRaCk7fgJe7.jpg"
 		},
 		{
+			"title": "Stargirl",
+			"type": "Fiction",
+			"year": 2000,
+			"rating": 5,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/51LMhatuo3L._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "The Burn Journals",
 			"type": "Fiction",
 			"year": 2004,
@@ -1108,6 +1117,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/lTAfmBEaTYyPf3bre8hdIYiE3RB.jpg"
 		},
 		{
+			"title": "Prince of Thorns",
+			"type": "Fiction",
+			"year": 2011,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81oYbzwQg4L._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Rebel",
 			"type": "Short Film",
 			"year": 2019,
@@ -1322,6 +1340,24 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/dBSD80B80N3sSN8IOtFNQjydlMb.jpg"
+		},
+		{
+			"title": "The Rise of Renegade X",
+			"type": "Fiction",
+			"year": 2010,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/71hwVNU3WGL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
+			"title": "The Rivalry of Renegade X",
+			"type": "Fiction",
+			"year": 2020,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81qlM-3qpLL._UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "The Saddest Boy in the World",
@@ -1558,6 +1594,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/s6U0XTaEy1zuQ70u3EkIFeruNEq.jpg"
 		},
 		{
+			"title": "Alan Cole is Not a Coward",
+			"type": "Fiction",
+			"year": 2017,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/71X8tVg917L._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "American Heart",
 			"type": "Film",
 			"year": 1992,
@@ -1574,6 +1619,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/70PP94pAEeS0MGmVEgYxyBcz2tR.jpg"
+		},
+		{
+			"title": "Aristotle and Dante Discover the Secrets of the Universe",
+			"type": "Fiction",
+			"year": 2012,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/91sGa37Qw+L._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "Au Revoir les Enfants",
@@ -1691,6 +1745,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://a.ltrbxd.com/resized/film-poster/4/9/2/2/5/5/492255-bound-0-2000-0-3000-crop.jpg?v=8a9209c07a"
+		},
+		{
+			"title": "Boy, Everywhere",
+			"type": "Fiction",
+			"year": 2020,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81PlGR6wRJL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "Boys in the Trees",
@@ -1898,6 +1961,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/vJDCHrIXx4QgolX6XjIAUHQZ6sk.jpg"
+		},
+		{
+			"title": "Emperor of Thorns",
+			"type": "Fiction",
+			"year": 2013,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_77a86e94-2ebc-4252-94e7-a3dc248436d4.jpg?v=1757126555"
 		},
 		{
 			"title": "End Zone",
@@ -2341,6 +2413,15 @@
 			"cover": "https://a.ltrbxd.com/resized/film-poster/1/6/2/3/4/2/162342-king-eternal-0-2000-0-3000-crop.jpg?v=365a1d8e23"
 		},
 		{
+			"title": "King of Thorns",
+			"type": "Fiction",
+			"year": 2012,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_01795f3c-cc0b-4131-aae8-ee2459ce2890.jpg?v=1757442619"
+		},
+		{
 			"title": "Kite Fight",
 			"type": "Film",
 			"year": 2014,
@@ -2708,6 +2789,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/79GTOCs8ZrzuLFtlRewDHgUXGIN.jpg"
+		},
+		{
+			"title": "Promise Boys",
+			"type": "Fiction",
+			"year": 2023,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81yvJZwM-oL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "Pylon",
@@ -3079,6 +3169,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/uAzKNxGnbK5SL7VF7UeQyZdQLHV.jpg"
 		},
 		{
+			"title": "The Betrayal of Renegade X",
+			"type": "Fiction",
+			"year": 2015,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/71hAvj6n64L._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "The Big Dam",
 			"type": "Short Film",
 			"year": 2015,
@@ -3349,6 +3448,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/aKCvdFFF5n80P2VdS7d8YBwbCjh.jpg"
 		},
 		{
+			"title": "The Phobia of Renegade X",
+			"type": "Fiction",
+			"year": 2017,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/91SirX3P8fL._UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "The Pursuit of Happyness",
 			"type": "Film",
 			"year": 2006,
@@ -3437,6 +3545,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/AaQp0YMGdt8RWYWyvGrX7cNJPDT.jpg"
+		},
+		{
+			"title": "The Trials of Renegade X",
+			"type": "Fiction",
+			"year": 2013,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81sk-mlkINL._UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "The Truants",
@@ -3842,6 +3959,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/h4T8Xeydkw53h9uIbulYsss25UF.jpg"
+		},
+		{
+			"title": "Artemis Fowl",
+			"type": "Fiction",
+			"year": 2001,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1630661894i/249747.jpg"
 		},
 		{
 			"title": "August Rush",
@@ -4654,6 +4780,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/wdbOnuSWnXGtzqYrif8OlmW8HYt.jpg"
 		},
 		{
+			"title": "One Man Guy",
+			"type": "Fiction",
+			"year": 2014,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81XCS60IL1L._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Operation: Cavity",
 			"type": "Short Film",
 			"year": 2022,
@@ -5264,6 +5399,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/a7IAqVHaBgOYZtp1Q5AGafrokvC.jpg"
+		},
+		{
+			"title": "Will Grayson, Will Grayson",
+			"type": "Fiction",
+			"year": 2010,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://cdn2.penguin.com.au/covers/original/9781921656231.jpg"
 		},
 		{
 			"title": "World's Best",
