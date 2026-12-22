@@ -298,6 +298,15 @@
 			"cover": "https://m.media-amazon.com/images/I/51LMhatuo3L._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
+			"title": "The Body",
+			"type": "Fiction",
+			"year": 1982,
+			"rating": 5,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81ltfxnwbYL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "The Burn Journals",
 			"type": "Fiction",
 			"year": 2004,
@@ -469,6 +478,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/8loKyeIDak8hm9TU6LBQvuBuDId.jpg"
 		},
 		{
+			"title": "Airborn",
+			"type": "Fiction",
+			"year": 2004,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://images.squarespace-cdn.com/content/v1/5b6b12b2372b96f704332c30/1534949413448-ANRR11B9F85N6T1IXJIA/Airborn10th.jpg"
+		},
+		{
 			"title": "Artun",
 			"type": "Short Film",
 			"year": 2014,
@@ -604,6 +622,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/a5VZBFNObZQiuKkzAarrQ2R91EA.jpg"
 		},
 		{
+			"title": "Bridge of Clay",
+			"type": "Fiction",
+			"year": 2018,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/91IbBA9ablL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Bring Her Back",
 			"type": "Film",
 			"year": 2025,
@@ -620,6 +647,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/2sFME73GaD8UsUxPUKe60cPdLif.jpg"
+		},
+		{
+			"title": "Challenger Deep",
+			"type": "Fiction",
+			"year": 2015,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81gzQ+FlX-L._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "Close your eyes",
@@ -1081,6 +1117,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/iKgxcUDbsHUWs9DpyS8q9HeWW02.jpg"
 		},
 		{
+			"title": "My Friends",
+			"type": "Fiction",
+			"year": 2025,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_332ab212-a0aa-4b45-9c3f-7e55353442ce.jpg?v=1781596996"
+		},
+		{
 			"title": "Native Boy",
 			"type": "Short Film",
 			"year": 2013,
@@ -1189,6 +1234,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/6vXxNzRLzas1Bxjtrz7rrxVXivj.jpg"
 		},
 		{
+			"title": "Skybreaker",
+			"type": "Fiction",
+			"year": 2005,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://images.squarespace-cdn.com/content/v1/5b6b12b2372b96f704332c30/1534949911721-04A2T76PSAEJN4LFV0D2/Skybreaker10th.jpg"
+		},
+		{
 			"title": "Sleeping Giant",
 			"type": "Film",
 			"year": 2015,
@@ -1214,6 +1268,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://a.ltrbxd.com/resized/film-poster/8/8/0/2/7/7/880277-soft-0-2000-0-3000-crop.jpg?v=28c325a0cd"
+		},
+		{
+			"title": "Starclimber",
+			"type": "Fiction",
+			"year": 2008,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://images.squarespace-cdn.com/content/v1/5b6b12b2372b96f704332c30/1534950328974-IGDOA5ZXBGCFFBOTYBKJ/Starclimber_10th.jpg"
 		},
 		{
 			"title": "Stolen Days",
@@ -3106,6 +3169,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/9P9YrE6HN7ahYwS8LAvh5OwiBZU.jpg"
 		},
 		{
+			"title": "Sunrise on the Reaping",
+			"type": "Fiction",
+			"year": 2025,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/61o5Q8IIq4L._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Super 8",
 			"type": "Film",
 			"year": 2011,
@@ -3167,6 +3239,24 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/uAzKNxGnbK5SL7VF7UeQyZdQLHV.jpg"
+		},
+		{
+			"title": "The Ballad of Songbirds and Snakes",
+			"type": "Fiction",
+			"year": 2020,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/819tY-gDcWL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
+			"title": "The Battle of the Labyrinth",
+			"type": "Fiction",
+			"year": 2008,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_c7dde38d-2a94-4664-a3ff-986fe92e9668.jpg?v=1783947719"
 		},
 		{
 			"title": "The Betrayal of Renegade X",
@@ -3421,6 +3511,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/reMosvnsgjXk1fU40KYx5vKjzGS.jpg"
 		},
 		{
+			"title": "The Lightning Thief",
+			"type": "Fiction",
+			"year": 2005,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_588c6913-2a9a-41ab-b8d8-0d759bc082bd.jpg?v=1781490965"
+		},
+		{
 			"title": "The Other Boy",
 			"type": "Fiction",
 			"year": 2016,
@@ -3502,6 +3601,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/yqKBehMZP3JNJSTJanqCViss2ci.jpg"
 		},
 		{
+			"title": "The Sea of Monsters",
+			"type": "Fiction",
+			"year": 2006,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/91CCCzQ5myL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "The Sinner's Son",
 			"type": "Short Film",
 			"year": 2021,
@@ -3545,6 +3653,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/AaQp0YMGdt8RWYWyvGrX7cNJPDT.jpg"
+		},
+		{
+			"title": "The Titan’s Curse",
+			"type": "Fiction",
+			"year": 2007,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_529511d9-4cb4-4977-9037-35b154bd79db.jpg?v=1781537722"
 		},
 		{
 			"title": "The Trials of Renegade X",
@@ -5750,6 +5867,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/puOpNadIqB5aZfPwL7ZEE5WpwxA.jpg"
+		},
+		{
+			"title": "The Last Olympian",
+			"type": "Fiction",
+			"year": null,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_47ab5a7e-953c-4289-ba73-1d2676de0eea.jpg?v=1763714741"
 		}
 	]
 }
