@@ -487,6 +487,15 @@
 			"cover": "https://a.ltrbxd.com/resized/film-poster/3/2/4/2/3/4/324234-a-band-of-thieves-0-2000-0-3000-crop.jpg?v=8388d992d6"
 		},
 		{
+			"title": "Adolescent Boys: Exploring Diverse Cultures of Boyhood",
+			"type": "Nonfiction",
+			"year": 2004,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
 			"title": "Aftermath",
 			"type": "Short Film",
 			"year": 2013,
@@ -629,6 +638,24 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/8TB0Bl08cAwgJerey47nFVyMyjC.jpg"
+		},
+		{
+			"title": "Boys & Sex: Young Men on Hookups, Love, Porn, Consent, and Navigating the New Masculinity",
+			"type": "Nonfiction",
+			"year": 2020,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Boys: What It Means to Become a Man",
+			"type": "Nonfiction",
+			"year": 2018,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
 		},
 		{
 			"title": "Breath",
@@ -4717,6 +4744,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/iYGDTWLEp3aCNlgA8lmTVfzTxVD.jpg"
 		},
 		{
+			"title": "Boys Will Be Boys: Power, Patriarchy and Toxic Masculinity",
+			"type": "Nonfiction",
+			"year": 2018,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
 			"title": "Breath",
 			"type": "Short Film",
 			"year": 2007,
@@ -6695,6 +6731,294 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/puOpNadIqB5aZfPwL7ZEE5WpwxA.jpg"
+		},
+		{
+			"title": "Angry White Men: American Masculinity at the End of an Era",
+			"type": "Nonfiction",
+			"year": 2013,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Boys Don’t Try? Rethinking Masculinity in Schools",
+			"type": "Nonfiction",
+			"year": 2019,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Boys of Few Words: Raising Our Sons to Communicate and Connect",
+			"type": "Nonfiction",
+			"year": 2006,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Boys, Childhood Domestic Abuse and Gang Involvement: Violence at Home, Violence On-Road",
+			"type": "Nonfiction",
+			"year": 2022,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Building a Trauma-Informed Restorative School: Skills and Approaches for Improving Culture and Behavior",
+			"type": "Nonfiction",
+			"year": 2020,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Cracking the Boy Code: How to Understand and Talk with Boys",
+			"type": "Nonfiction",
+			"year": 2018,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Creating Consent Culture: A Handbook for Educators",
+			"type": "Nonfiction",
+			"year": 2022,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Deep Secrets: Boys’ Friendships and the Crisis of Connection",
+			"type": "Nonfiction",
+			"year": 2011,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Dude, You’re a Fag: Masculinity and Sexuality in High School",
+			"type": "Nonfiction",
+			"year": 2007,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Engaged Fatherhood for Men, Families and Gender Equality: Healthcare, Social Policy, and Work Perspectives",
+			"type": "Nonfiction",
+			"year": 2022,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Gaming and Extremism: The Radicalization of Digital Playgrounds",
+			"type": "Nonfiction",
+			"year": 2024,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "How to Raise a Boy: The Power of Connection to Build Good Men",
+			"type": "Nonfiction",
+			"year": 2019,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "I Can Learn from You: Boys as Relational Learners",
+			"type": "Nonfiction",
+			"year": 2014,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Masculinities",
+			"type": "Nonfiction",
+			"year": 1995,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Masculinities and Mental Health in Young Men: From Echo Chambers to Evidence",
+			"type": "Nonfiction",
+			"year": 2024,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Of Boys and Men: Why the Modern Male Is Struggling, Why It Matters, and What to Do about It",
+			"type": "Nonfiction",
+			"year": 2022,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Politics of Masculinities: Men in Movements",
+			"type": "Nonfiction",
+			"year": 1997,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Raising Cain: Protecting the Emotional Life of Boys",
+			"type": "Nonfiction",
+			"year": 1999,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Reaching Boys, Teaching Boys: Strategies That Work—and Why",
+			"type": "Nonfiction",
+			"year": 2010,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Rebels with a Cause: Reimagining Boys, Ourselves, and Our Culture",
+			"type": "Nonfiction",
+			"year": 2024,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Refusing to Be a Man: Essays on Social Justice",
+			"type": "Nonfiction",
+			"year": 1989,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "So What’s a Boy? Addressing Issues of Masculinity and Schooling",
+			"type": "Nonfiction",
+			"year": 2003,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Speaking of Boys: Answers to the Most Asked Questions About Raising Sons",
+			"type": "Nonfiction",
+			"year": 2000,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Talk to Your Boys: 16 Conversations to Help Tweens and Teens Grow into Confident, Caring Young Men",
+			"type": "Nonfiction",
+			"year": 2025,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Teaching Boys: Developing Classroom Practices That Work",
+			"type": "Nonfiction",
+			"year": 2007,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "The Little Book of Restorative Justice in Education: Fostering Responsibility, Healing, and Hope in Schools",
+			"type": "Nonfiction",
+			"year": 2016,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "To Raise a Boy: Classrooms, Locker Rooms, Bedrooms, and the Hidden Struggles of American Boyhood",
+			"type": "Nonfiction",
+			"year": 2021,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Toward a New Psychology of Gender: A Reader",
+			"type": "Nonfiction",
+			"year": 1997,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "We Real Cool: Black Men and Masculinity",
+			"type": "Nonfiction",
+			"year": 2004,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "When Boys Become Boys: Development, Relationships, and Masculinity",
+			"type": "Nonfiction",
+			"year": 2014,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Young Masculinities: Understanding Boys in Contemporary Society",
+			"type": "Nonfiction",
+			"year": 2002,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
+		},
+		{
+			"title": "Young Men’s Online Lives: Cultivating Critical Digital Dispositions for Gender Justice",
+			"type": "Nonfiction",
+			"year": 2025,
+			"rating": null,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": ""
 		}
 	]
 }
