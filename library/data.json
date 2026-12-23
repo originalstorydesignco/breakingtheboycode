@@ -2,6 +2,15 @@
 	"items": [
 		{
 			"title": "A Monster Calls",
+			"type": "Fiction",
+			"year": 2011,
+			"rating": 5,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/A18iLYm0baL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
+			"title": "A Monster Calls",
 			"type": "Film",
 			"year": 2016,
 			"rating": 5,
@@ -253,6 +262,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/yjBbl4iLk3Zj5erRq4FjlyyTrWu.jpg"
 		},
 		{
+			"title": "Sadness Is a White Bird",
+			"type": "Fiction",
+			"year": 2018,
+			"rating": 5,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1502042251i/35297191.jpg"
+		},
+		{
 			"title": "Safety",
 			"type": "Short Film",
 			"year": 2019,
@@ -377,6 +395,15 @@
 			"consumed": "2026-05-18",
 			"consumedYear": 2026,
 			"cover": "https://image.tmdb.org/t/p/w780/fGYX0LCsL4hcirSChhHAevT09nT.jpg"
+		},
+		{
+			"title": "We the Animals",
+			"type": "Fiction",
+			"year": 2011,
+			"rating": 5,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/91sA7KW5aYL._AC_UF894,1000_QL80_.jpg"
 		},
 		{
 			"title": "We the Animals",
@@ -766,6 +793,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/6pszViNvKr1r31pP7gJNYDHEx5P.jpg"
 		},
 		{
+			"title": "Extremely Loud and Incredibly Close",
+			"type": "Fiction",
+			"year": 2005,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/71dVs-qWg6L._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "For My Mother",
 			"type": "Short Film",
 			"year": 2025,
@@ -901,6 +937,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/5ZsDUYxQoyeTW0ADZbXcxVxkyfV.jpg"
 		},
 		{
+			"title": "In Other Lands",
+			"type": "Fiction",
+			"year": 2017,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1496783711i/31944679.jpg"
+		},
+		{
 			"title": "Invincible",
 			"type": "Short Film",
 			"year": 2022,
@@ -917,6 +962,33 @@
 			"consumed": "2025-10-18",
 			"consumedYear": 2025,
 			"cover": "https://image.tmdb.org/t/p/w780/4C7ZHv5LUPq7XzxC3nq8mBr77sP.jpg"
+		},
+		{
+			"title": "Jade City",
+			"type": "Fiction",
+			"year": 2017,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_2431171f-b6e0-4eaf-b5b2-08b4d82f20e1.jpg?v=1775574141"
+		},
+		{
+			"title": "Jade Legacy",
+			"type": "Fiction",
+			"year": 2021,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/810RA8MlS3L._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
+			"title": "Jade War",
+			"type": "Fiction",
+			"year": 2019,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/816uJEAw9qL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "Jojo Rabbit",
@@ -971,6 +1043,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/7SuPHSo9Uw8GACkP2oPst512Qhl.jpg"
+		},
+		{
+			"title": "Let’s Go Swimming on Doomsday",
+			"type": "Fiction",
+			"year": 2019,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1542657014i/39993898.jpg"
 		},
 		{
 			"title": "Levi",
@@ -1315,6 +1396,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/VHSzNBTwxV8vh7wylo7O9CLdac.jpg"
 		},
 		{
+			"title": "The Institute",
+			"type": "Fiction",
+			"year": 2019,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_43435de0-4444-4542-8426-1def5709c652.jpg?v=1772863335&width=1200"
+		},
+		{
 			"title": "The Kings of the World",
 			"type": "Film",
 			"year": 2022,
@@ -1324,6 +1414,24 @@
 			"cover": "https://image.tmdb.org/t/p/w780/iK46b6jYIKvaakp7qKt0BKexN53.jpg"
 		},
 		{
+			"title": "The Lesser Blessed",
+			"type": "Fiction",
+			"year": 1996,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_f0672254-0a06-42cc-8383-5320980ec7c7.jpg?v=1785614567"
+		},
+		{
+			"title": "The Little Prince",
+			"type": "Fiction",
+			"year": 1943,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/71t+4m5lz0L._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "The Long Walk",
 			"type": "Fiction",
 			"year": 1979,
@@ -1331,6 +1439,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://m.media-amazon.com/images/I/913EVC8lduL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
+			"title": "The Name of the Wind",
+			"type": "Fiction",
+			"year": 2007,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/61663XePEpL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "The Old Young Crow",
@@ -1349,6 +1466,24 @@
 			"consumed": "2026-04-13",
 			"consumedYear": 2026,
 			"cover": "https://image.tmdb.org/t/p/w780/bbienN6xODfWHKoPwDcCEbGhYCk.jpg"
+		},
+		{
+			"title": "The Outsiders",
+			"type": "Fiction",
+			"year": 1967,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/71Bg39CmhoL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
+			"title": "The Perks of Being a Wallflower",
+			"type": "Fiction",
+			"year": 1999,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81I7vXqjEML._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "The Plague",
@@ -1421,6 +1556,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/l8cwuB5WJSoj4uMAsnzuHBOMaSJ.jpg"
+		},
+		{
+			"title": "The Wise Man’s Fear",
+			"type": "Fiction",
+			"year": 2011,
+			"rating": 4,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/71ZCcfDhHNL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "These Things Take Time",
@@ -1810,6 +1954,24 @@
 			"cover": "https://image.tmdb.org/t/p/w780/nZzSxliBkqVqRaXKCnQVr59VcNt.jpg"
 		},
 		{
+			"title": "Bridge to Terabithia",
+			"type": "Fiction",
+			"year": 1977,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81sq4waUEjL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
+			"title": "Brisingr",
+			"type": "Fiction",
+			"year": 2008,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_80201778-0101-42f6-8cff-761e99eac875.jpg?v=1772861637"
+		},
+		{
 			"title": "Brotherly",
 			"type": "Short Film",
 			"year": 2008,
@@ -1945,6 +2107,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/csCskEeh8mQxsJsuL48U8WWTCqD.jpg"
 		},
 		{
+			"title": "Dear Martin",
+			"type": "Fiction",
+			"year": 2017,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/71zBu5T8N0L._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Demolition",
 			"type": "Film",
 			"year": 2015,
@@ -1999,6 +2170,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/tfru8DXWORILUDJTFQQPTTWUI3c.jpg"
 		},
 		{
+			"title": "Eldest",
+			"type": "Fiction",
+			"year": 2005,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/91UnOoceqcL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Embers & Dust",
 			"type": "Short Film",
 			"year": 2016,
@@ -2032,7 +2212,7 @@
 			"rating": 3,
 			"consumed": "",
 			"consumedYear": null,
-			"cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1528385187i/901.jpg"
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_443764c0-21e4-469d-abd1-1dd978ea83d9.jpg?v=1757450031"
 		},
 		{
 			"title": "Ender’s Shadow",
@@ -2041,7 +2221,16 @@
 			"rating": 3,
 			"consumed": "",
 			"consumedYear": null,
-			"cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1424904668i/9532.jpg"
+			"cover": "https://m.media-amazon.com/images/I/8168EG9HakL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
+			"title": "Eragon",
+			"type": "Fiction",
+			"year": 2002,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/91EJQU2B4cL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "Even Though It's Night",
@@ -2114,6 +2303,15 @@
 			"consumed": "2026-05-10",
 			"consumedYear": 2026,
 			"cover": "https://image.tmdb.org/t/p/w780/1yHbqXmRhNvzsgfi7lDwtDnSumh.jpg"
+		},
+		{
+			"title": "Freak the Mighty",
+			"type": "Fiction",
+			"year": 1993,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81jFYHxvQ9L._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "Friend",
@@ -2252,12 +2450,39 @@
 		},
 		{
 			"title": "Holes",
+			"type": "Fiction",
+			"year": 1998,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://res.cloudinary.com/bloomsbury-atlas/image/upload/w_568,c_scale,dpr_1.5/jackets/9781408865231.jpg"
+		},
+		{
+			"title": "Holes",
 			"type": "Film",
 			"year": 2003,
 			"rating": 3,
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/o2Dm2mcE1qW8vT0bpsJO5OMBbqa.jpg"
+		},
+		{
+			"title": "Hoot",
+			"type": "Fiction",
+			"year": 2002,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/71ObAD8HMoL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
+			"title": "How to Be Remy Cameron",
+			"type": "Fiction",
+			"year": 2019,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1553152737i/42371064.jpg"
 		},
 		{
 			"title": "How Tommy Lemenchick Became a Grade 7 Legend",
@@ -2296,6 +2521,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/kBDJBtncA1HYIvoJZ1wkQDpB0Xc.jpg"
 		},
 		{
+			"title": "Inheritance",
+			"type": "Fiction",
+			"year": 2011,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/91B3MnMNFSL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Iron Hands",
 			"type": "Short Film",
 			"year": 2017,
@@ -2303,6 +2537,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/i3pkYURaYxW90MrcJnV4RF54Z2c.jpg"
+		},
+		{
+			"title": "It",
+			"type": "Fiction",
+			"year": 1986,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/71zxzWrAPgL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "It",
@@ -2530,6 +2773,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/sNWEzdrLnluXUeBo91L9pirOFIt.jpg"
 		},
 		{
+			"title": "Life of Pi",
+			"type": "Fiction",
+			"year": null,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/513YPBWCN0L._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Lions in the Corner",
 			"type": "Short Film",
 			"year": 2019,
@@ -2638,6 +2890,15 @@
 			"cover": "https://m.media-amazon.com/images/M/MV5BOTk4YTgyZDUtYTIyYS00MzMxLThhNTItMzM0NTdkN2VkYjYzXkEyXkFqcGc@._V1_.jpg"
 		},
 		{
+			"title": "More Happy Than Not",
+			"type": "Fiction",
+			"year": 2015,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/817wneE8xEL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Mowgli: Legend of the Jungle",
 			"type": "Film",
 			"year": 2018,
@@ -2737,6 +2998,33 @@
 			"cover": "https://image.tmdb.org/t/p/w780/hNsoBLuL07vpK6A6ndplV3uH9FR.jpg"
 		},
 		{
+			"title": "Nyxia",
+			"type": "Fiction",
+			"year": 2017,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/71PrbIDPPVL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
+			"title": "Nyxia Unleashed",
+			"type": "Fiction",
+			"year": 2018,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/91kvu5YsCrL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
+			"title": "Nyxia Uprising",
+			"type": "Fiction",
+			"year": 2019,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/91oq9vH5cwL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Oasis",
 			"type": "Short Film",
 			"year": 2022,
@@ -2800,6 +3088,15 @@
 			"cover": "https://a.ltrbxd.com/resized/film-poster/3/1/3/5/5/31355-paris-is-burning-0-2000-0-3000-crop.jpg?v=5f4fd6ecd0"
 		},
 		{
+			"title": "Patron Saints of Nothing",
+			"type": "Fiction",
+			"year": 2019,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81rdjpHcigL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Percy Jackson and the Olympians",
 			"type": "Show",
 			"year": 2023,
@@ -2854,6 +3151,42 @@
 			"cover": "https://image.tmdb.org/t/p/w780/79GTOCs8ZrzuLFtlRewDHgUXGIN.jpg"
 		},
 		{
+			"title": "Priest of Bones",
+			"type": "Fiction",
+			"year": 2018,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1517589565i/37884491.jpg"
+		},
+		{
+			"title": "Priest of Crowns",
+			"type": "Fiction",
+			"year": 2022,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1631069254i/53646662.jpg"
+		},
+		{
+			"title": "Priest of Gallows",
+			"type": "Fiction",
+			"year": 2021,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81yr0tt4CjL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
+			"title": "Priest of Lies",
+			"type": "Fiction",
+			"year": 2019,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/91OD2jWTRmL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Promise Boys",
 			"type": "Fiction",
 			"year": 2023,
@@ -2890,6 +3223,15 @@
 			"cover": "https://m.media-amazon.com/images/I/81wGzzxqHSL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
+			"title": "Red Seas Under Red Skies",
+			"type": "Fiction",
+			"year": 2007,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/A1Ug4vf5dcL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Remember When",
 			"type": "Short Film",
 			"year": 2020,
@@ -2897,6 +3239,15 @@
 			"consumed": "2026-11-09",
 			"consumedYear": 2026,
 			"cover": "https://image.tmdb.org/t/p/w780/rdcsAQm8po0YCN1oNCbm6sMBKVr.jpg"
+		},
+		{
+			"title": "Retribution Falls",
+			"type": "Fiction",
+			"year": 2009,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/71BD5RF21RL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "Rival",
@@ -2978,6 +3329,15 @@
 			"consumed": "2026-06-09",
 			"consumedYear": 2026,
 			"cover": "https://image.tmdb.org/t/p/w780/k0BuVKkEmbuX7CpDnURYDOilmb5.jpg"
+		},
+		{
+			"title": "Scythe",
+			"type": "Fiction",
+			"year": 2016,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/91m7Qojd4hL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "Secrets of War",
@@ -3070,6 +3430,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/thZTNxACsTdnu0TILNZ1xGH3mya.jpg"
 		},
 		{
+			"title": "Small Town Pride",
+			"type": "Fiction",
+			"year": 2022,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81eQfKGcNZL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Smoke Bomb Boys",
 			"type": "Short Film",
 			"year": 2015,
@@ -3160,6 +3529,15 @@
 			"cover": "https://images.squarespace-cdn.com/content/v1/5b6b12b2372b96f704332c30/1534950328974-IGDOA5ZXBGCFFBOTYBKJ/Starclimber_10th.jpg"
 		},
 		{
+			"title": "Steelheart",
+			"type": "Fiction",
+			"year": 2013,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81WdrYzWaEL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Storm Room",
 			"type": "Short Film",
 			"year": 2018,
@@ -3232,6 +3610,24 @@
 			"cover": "https://image.tmdb.org/t/p/w780/7GRtgcHc2kMMA6Xy7JMOs3kYcsX.jpg"
 		},
 		{
+			"title": "The Absolutely True Diary of a Part-Time Indian",
+			"type": "Fiction",
+			"year": 2007,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/71hh7RdiLSL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
+			"title": "The Ace of Skulls",
+			"type": "Fiction",
+			"year": 2013,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/71fv7AVsD5L._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "The Adam Project",
 			"type": "Film",
 			"year": 2022,
@@ -3293,6 +3689,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/pXeSJb3LIFalPXOWe9ZDPapRfq3.jpg"
+		},
+		{
+			"title": "The Black Lung Captain",
+			"type": "Fiction",
+			"year": 2010,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/71HxtR2W3ZL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "The Boy",
@@ -3466,6 +3871,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/nh6xU7IKEPdrBPYKezf6iKi1Jgc.jpg"
 		},
 		{
+			"title": "The Iron Jackal",
+			"type": "Fiction",
+			"year": 2011,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81Sn7jMicEL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "The Kid",
 			"type": "Film",
 			"year": 2019,
@@ -3502,6 +3916,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/6dcIbwJuxlEnzLe0EaGFvsh4ZdS.jpg"
 		},
 		{
+			"title": "The Kite Runner",
+			"type": "Fiction",
+			"year": 2003,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/71TUmY1RDNL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "The Landing",
 			"type": "Short Film",
 			"year": 2013,
@@ -3529,6 +3952,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/i8RfIvSVHUfKyuFX9lnsUHlyVQ3.jpg"
 		},
 		{
+			"title": "The Lies of Locke Lamora",
+			"type": "Fiction",
+			"year": 2006,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/914v1HMS3ML._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "The Life of Chuck",
 			"type": "Film",
 			"year": 2024,
@@ -3554,6 +3986,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://www.indigo.ca/cdn/shop/files/1_588c6913-2a9a-41ab-b8d8-0d759bc082bd.jpg?v=1781490965"
+		},
+		{
+			"title": "The Maze Runner",
+			"type": "Fiction",
+			"year": 2009,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/61x7JsmTRrL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "The Other Boy",
@@ -3599,6 +4040,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/lBYOKAMcxIvuk9s9hMuecB9dPBV.jpg"
+		},
+		{
+			"title": "The Republic of Thieves",
+			"type": "Fiction",
+			"year": 2013,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/A1pHrO2VbrL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "The Rest of Us Just Live Here",
@@ -3709,6 +4159,15 @@
 			"cover": "https://www.indigo.ca/cdn/shop/files/1_529511d9-4cb4-4977-9037-35b154bd79db.jpg?v=1781537722"
 		},
 		{
+			"title": "The Toll",
+			"type": "Fiction",
+			"year": 2019,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_796fcb42-76ca-4022-8c15-498c0a5e2e5a.jpg?v=1788905055"
+		},
+		{
 			"title": "The Trials of Renegade X",
 			"type": "Fiction",
 			"year": 2013,
@@ -3772,6 +4231,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/arCxFCw87jm3wIXeAMM8EkzIa5b.jpg"
 		},
 		{
+			"title": "Thunderhead",
+			"type": "Fiction",
+			"year": 2018,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_dae7e36b-f946-4521-beb4-954749551ba1.jpg?v=1775574540"
+		},
+		{
 			"title": "Time",
 			"type": "Short Film",
 			"year": 2013,
@@ -3806,6 +4274,15 @@
 			"consumed": "2026-08-30",
 			"consumedYear": 2026,
 			"cover": "https://image.tmdb.org/t/p/w780/q8iDavUHwOxCDNMhmCMn4pMumLy.jpg"
+		},
+		{
+			"title": "Two Boys Kissing",
+			"type": "Fiction",
+			"year": 2013,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/71T49shYJhL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "Vampires vs. the Bronx",
@@ -3871,6 +4348,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/nphsStbtAuJ2IaXtCvDXDwMUF5N.jpg"
 		},
 		{
+			"title": "Where the Red Fern Grows",
+			"type": "Fiction",
+			"year": 1961,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_1b402742-f946-42b0-af69-983ac1aa77b7.jpg?v=1757243065"
+		},
+		{
 			"title": "Where the Wild Things Are",
 			"type": "Film",
 			"year": 2009,
@@ -3905,6 +4391,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/hDDXIWLBS6rNPJS4tQvEXWxGXjK.jpg"
+		},
+		{
+			"title": "Wonder",
+			"type": "Fiction",
+			"year": 2012,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_9995c88f-cea1-4af7-a96f-e477b8214a35.jpg?v=1775574639"
 		},
 		{
 			"title": "Wrong Bathroom",
@@ -4123,6 +4618,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/cMch3tiexw3FdOEeZxMWVel61Xg.jpg"
 		},
 		{
+			"title": "Any Way the Wind Blows",
+			"type": "Fiction",
+			"year": 2021,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1610744543l/52190991.jpg"
+		},
+		{
 			"title": "Arcadian",
 			"type": "Film",
 			"year": 2024,
@@ -4247,6 +4751,24 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/fJIED9BgUbTVt0IjY0Lxi7zuhol.jpg"
+		},
+		{
+			"title": "Calamity",
+			"type": "Fiction",
+			"year": 2016,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81r2EGt-c2L._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
+			"title": "Carry On",
+			"type": "Fiction",
+			"year": 2015,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_c669e612-df2d-476b-afb0-731181721b69.jpg?v=1775574291&width=853"
 		},
 		{
 			"title": "Cast No Shadow",
@@ -4411,6 +4933,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/sVGZwzgmpzZm8qrFXQESUxnzBOJ.jpg"
 		},
 		{
+			"title": "Firefight",
+			"type": "Fiction",
+			"year": 2015,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81UGtDNqSkL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Follow You Follow Me",
 			"type": "Short Film",
 			"year": 1979,
@@ -4510,6 +5041,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/tMdoCRx0XIPR5uYBwxbxR7WCNBb.jpg"
 		},
 		{
+			"title": "Hatchet",
+			"type": "Fiction",
+			"year": 1987,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81gBV90F+zL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Headlong",
 			"type": "Short Film",
 			"year": 2012,
@@ -4562,6 +5102,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://m.media-amazon.com/images/I/814bETcTClL._UF1000,1000_QL80_.jpg"
+		},
+		{
+			"title": "I Am Number Four",
+			"type": "Fiction",
+			"year": 2010,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_8b278c9b-492b-4f55-8c06-30e10dab7a4f.jpg?v=1757122383"
 		},
 		{
 			"title": "I Declare War",
@@ -4978,6 +5527,15 @@
 			"cover": "https://m.media-amazon.com/images/I/81XCS60IL1L._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
+			"title": "Openly Straight",
+			"type": "Fiction",
+			"year": 2013,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/61LIJ4Z0otL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Operation: Cavity",
 			"type": "Short Film",
 			"year": 2022,
@@ -5041,6 +5599,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/wJ9G6pLuuGyyzVURh3gNGfTtTD3.jpg"
 		},
 		{
+			"title": "Primitives",
+			"type": "Fiction",
+			"year": 2022,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/91y2Gf-LmEL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Rain, Rain, Run Away",
 			"type": "Short Film",
 			"year": 2019,
@@ -5048,6 +5615,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/j1V6jwGKHbD0CQh4cqdd3oN0RjY.jpg"
+		},
+		{
+			"title": "Ready Player One",
+			"type": "Fiction",
+			"year": 2011,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/91FGDm7MfIL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "reConception",
@@ -5086,6 +5662,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/7EsSOxfgr4aoEFdC74Uwmk6gsN9.jpg"
 		},
 		{
+			"title": "Running With Lions",
+			"type": "Fiction",
+			"year": 2018,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/71Na5CfccyL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Saint Ralph",
 			"type": "Film",
 			"year": 2004,
@@ -5111,6 +5696,15 @@
 			"consumed": "2026-01-20",
 			"consumedYear": 2026,
 			"cover": "https://image.tmdb.org/t/p/w780/JrhyAF4vwuDuUpohYGw61nXFMw.jpg"
+		},
+		{
+			"title": "Simon vs. the Homo Sapiens Agenda",
+			"type": "Fiction",
+			"year": 2015,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/91EoGmAw1HL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "Skin",
@@ -5248,6 +5842,51 @@
 			"cover": "https://image.tmdb.org/t/p/w780/p9ZUzCyy9wRTDuuQexkQ78R2BgF.jpg"
 		},
 		{
+			"title": "The Black Prism",
+			"type": "Fiction",
+			"year": 2010,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_3118290d-7f24-48f5-b9e7-abb9897f8e4c.jpg?v=1763719695"
+		},
+		{
+			"title": "The Blinding Knife",
+			"type": "Fiction",
+			"year": 2012,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_14d02349-46ff-49bb-80a5-cf9702db86b6.jpg?v=1757126730"
+		},
+		{
+			"title": "The Blood Mirror",
+			"type": "Fiction",
+			"year": 2014,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_e841678f-0357-405c-8ddf-0fa3d72e5027.jpg?v=1763685241"
+		},
+		{
+			"title": "The Broken Eye",
+			"type": "Fiction",
+			"year": 2014,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_2b41b83f-efa1-4730-aa00-48d46bf9e131.jpg?v=1772865913&width=831"
+		},
+		{
+			"title": "The Burning White",
+			"type": "Fiction",
+			"year": 2019,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_105ec93a-4d35-4f0d-9536-0a7bd11c1c48.jpg?v=1763719693"
+		},
+		{
 			"title": "The Cameraman",
 			"type": "Short Film",
 			"year": 2016,
@@ -5273,6 +5912,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/i9GUSgddIqrroubiLsvvMRYyRy0.jpg"
+		},
+		{
+			"title": "The Death Cure",
+			"type": "Fiction",
+			"year": 2011,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/61xblk5JTkL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "The Dive",
@@ -5374,6 +6022,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/tg7MuAFkD8MW35MkWcbrLnkeiWQ.jpg"
 		},
 		{
+			"title": "The Novice",
+			"type": "Fiction",
+			"year": 2015,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/914k3285YHL._UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "The One You Never Forget",
 			"type": "Short Film",
 			"year": 2019,
@@ -5399,6 +6056,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/yOrU0hTfTQcIvh0gLJNmHgeCBzs.jpg"
+		},
+		{
+			"title": "The Scorch Trials",
+			"type": "Fiction",
+			"year": 2010,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://i.ebayimg.com/images/g/6SkAAOSwuOpbZR99/s-l1200.jpg"
 		},
 		{
 			"title": "The Strange Fascinations of Noah Hypnotik",
@@ -5435,6 +6101,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/9xBrAsv4tNjJcS1oJcNSRJ680Oa.jpg"
+		},
+		{
+			"title": "The Vigilante Poets of Selwyn Academy",
+			"type": "Fiction",
+			"year": 2014,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/51Pwj5o9zcL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "The White King",
@@ -5552,6 +6227,15 @@
 			"consumed": "2026-03-11",
 			"consumedYear": 2026,
 			"cover": "https://image.tmdb.org/t/p/w780/fAgunbyxLaFCL5imXiZOLKf5zQY.jpg"
+		},
+		{
+			"title": "Wayward Son",
+			"type": "Fiction",
+			"year": 2019,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/91yfdNcfFNL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "Wednesdays",
@@ -5680,6 +6364,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/iXMvYIlzzJBs352CfeiQcBvovZt.jpg"
 		},
 		{
+			"title": "Autoboyography",
+			"type": "Fiction",
+			"year": 2017,
+			"rating": 1,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_f73b3a06-de4f-410b-a6bc-917337c23d5a.jpg?v=1782637581"
+		},
+		{
 			"title": "Boy",
 			"type": "Short Film",
 			"year": 2004,
@@ -5759,6 +6452,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/mhqeQfSok4kVsatpUJv06oHAHMk.jpg"
+		},
+		{
+			"title": "Grasshopper Jungle",
+			"type": "Fiction",
+			"year": 2014,
+			"rating": 1,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_27db0e06-0073-4155-b9d2-3325e965fcf1.jpg?v=1757119159"
 		},
 		{
 			"title": "Julian",
@@ -5860,6 +6562,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/suLFg4UjvM5BoDipg2Wu3gZ802T.jpg"
 		},
 		{
+			"title": "The Boy I Am",
+			"type": "Fiction",
+			"year": 2021,
+			"rating": 1,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/713u8hE8EiL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "The Erlprince",
 			"type": "Film",
 			"year": 2016,
@@ -5869,6 +6580,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/qXLwPinpiuRvE5s3mbO0XmdcJWW.jpg"
 		},
 		{
+			"title": "The Fascinators",
+			"type": "Fiction",
+			"year": 2020,
+			"rating": 1,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1569526811l/45304055.jpg"
+		},
+		{
 			"title": "The Good Son",
 			"type": "Film",
 			"year": 1993,
@@ -5876,6 +6596,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/6jZ1eef6SCVSMb4o1pSHHq84Nyf.jpg"
+		},
+		{
+			"title": "The Gravity of Us",
+			"type": "Fiction",
+			"year": 2020,
+			"rating": 1,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/91sYS+BvGOL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "The Nature of Nicholas",
@@ -5896,6 +6625,15 @@
 			"cover": "https://a.ltrbxd.com/resized/film-poster/6/1/3/9/9/4/613994-the-race-0-2000-0-3000-crop.jpg?v=dea74d7cae"
 		},
 		{
+			"title": "The Ruins of Gorlan",
+			"type": "Fiction",
+			"year": 2004,
+			"rating": 1,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.pluggedin.com/wp-content/uploads/2020/01/ruins-of-gorlan-cover.jpg"
+		},
+		{
 			"title": "The Shower",
 			"type": "Short Film",
 			"year": 2026,
@@ -5912,6 +6650,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://a.ltrbxd.com/resized/film-poster/3/8/3/1/4/4/383144-the-swimmer-0-2000-0-3000-crop.jpg?v=085cb391f3"
+		},
+		{
+			"title": "The Thief",
+			"type": "Fiction",
+			"year": 1996,
+			"rating": 1,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_e3a921d2-4a49-4548-acdd-1a4665960313.jpg?v=1772862127&width=416"
 		},
 		{
 			"title": "We Are Totally Normal",
