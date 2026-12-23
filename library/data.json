@@ -1648,6 +1648,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/70PP94pAEeS0MGmVEgYxyBcz2tR.jpg"
 		},
 		{
+			"title": "An Echo of Things to Come",
+			"type": "Fiction",
+			"year": 2017,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81GTeQh3QGL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "Aristotle and Dante Discover the Secrets of the Universe",
 			"type": "Fiction",
 			"year": 2012,
@@ -2015,6 +2024,24 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/bqdqSZkojL4AuFoTANPkKTyn1Cc.jpg"
+		},
+		{
+			"title": "Ender’s Game",
+			"type": "Fiction",
+			"year": 1985,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1528385187i/901.jpg"
+		},
+		{
+			"title": "Ender’s Shadow",
+			"type": "Fiction",
+			"year": 1999,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1424904668i/9532.jpg"
 		},
 		{
 			"title": "Even Though It's Night",
@@ -3511,6 +3538,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/reMosvnsgjXk1fU40KYx5vKjzGS.jpg"
 		},
 		{
+			"title": "The Light of All That Falls",
+			"type": "Fiction",
+			"year": 2019,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81WXF4L-SkL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
 			"title": "The Lightning Thief",
 			"type": "Fiction",
 			"year": 2005,
@@ -3608,6 +3644,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://m.media-amazon.com/images/I/91CCCzQ5myL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
+			"title": "The Shadow of What Was Lost",
+			"type": "Fiction",
+			"year": 2014,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81P9T1BVbOL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "The Sinner's Son",
@@ -4238,6 +4283,24 @@
 			"consumed": "2026-06-20",
 			"consumedYear": 2026,
 			"cover": "https://image.tmdb.org/t/p/w780/m2xu3wGqy1gSYMDOPta6V0Au8Vh.jpg"
+		},
+		{
+			"title": "Darius the Great Deserves Better",
+			"type": "Fiction",
+			"year": 2020,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/I/81apPHs5oeL._AC_UF1000,1000_QL80_.jpg"
+		},
+		{
+			"title": "Darius the Great Is Not Okay",
+			"type": "Fiction",
+			"year": 2018,
+			"rating": 2,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1520460519i/37506437.jpg"
 		},
 		{
 			"title": "Dead Hearts",
