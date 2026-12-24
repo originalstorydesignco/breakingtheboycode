@@ -506,7 +506,7 @@
 		},
 		{
 			"title": "A Series of Unfortunate Events",
-			"type": "Fiction",
+			"type": "Show",
 			"year": 2017,
 			"rating": 4,
 			"consumed": "",
@@ -7120,15 +7120,6 @@
 			"cover": "https://m.media-amazon.com/images/I/81jnW0-tYQL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
-			"title": "Boys, Childhood Domestic Abuse and Gang Involvement: Violence at Home, Violence On-Road",
-			"type": "Nonfiction",
-			"year": 2022,
-			"rating": null,
-			"consumed": "",
-			"consumedYear": null,
-			"cover": "https://images.squarespace-cdn.com/content/5d77e56c1fc5e024160affa9/1664391381536-8TPEBJYSIVOZTC1AT3TC/9781529219807-1008843-800x600.jpg"
-		},
-		{
 			"title": "Dating and Sex: A Guide for the 21st Century Teen Boy",
 			"type": "Nonfiction",
 			"year": 2016,
@@ -7136,15 +7127,6 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://m.media-amazon.com/images/I/519ZtqfeehL._UF1000,1000_QL80_.jpg"
-		},
-		{
-			"title": "Engaged Fatherhood for Men, Families and Gender Equality: Healthcare, Social Policy, and Work Perspectives",
-			"type": "Nonfiction",
-			"year": 2022,
-			"rating": null,
-			"consumed": "",
-			"consumedYear": null,
-			"cover": "https://images.squarespace-cdn.com/content/5d77e56c1fc5e024160affa9/1653405018212-WJP80EPGVWBMYD15T3OX/2022_Book_EngagedFatherhoodForMenFamilie.jpg"
 		},
 		{
 			"title": "Gaming and Extremism: The Radicalization of Digital Playgrounds",
@@ -7165,15 +7147,6 @@
 			"cover": "https://m.media-amazon.com/images/I/71BjiABAqSL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
-			"title": "Masculinities and Mental Health in Young Men: From Echo Chambers to Evidence",
-			"type": "Nonfiction",
-			"year": 2024,
-			"rating": null,
-			"consumed": "",
-			"consumedYear": null,
-			"cover": "https://images.squarespace-cdn.com/content/5d77e56c1fc5e024160affa9/1726512844742-6EKZ2TGESNMM8G9U849Y/978-3-031-64053-7.jpeg"
-		},
-		{
 			"title": "Men Who Hate Women: From Incels to Pickup Artists: The Truth about Extreme Misogyny and How It Affects Us All",
 			"type": "Nonfiction",
 			"year": 2020,
@@ -7181,15 +7154,6 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781398504653/men-who-hate-women-9781398504653_hr.jpg"
-		},
-		{
-			"title": "Politics of Masculinities: Men in Movements",
-			"type": "Nonfiction",
-			"year": 1997,
-			"rating": null,
-			"consumed": "",
-			"consumedYear": null,
-			"cover": "https://images.squarespace-cdn.com/content/5d77e56c1fc5e024160affa9/1608576533628-3UQYEQKDDZ4XOAAJ36SP/61DEHjoJ5dL.jpg"
 		},
 		{
 			"title": "Raising Boys to Be Good Men: A Parent’s Guide to Bringing Up Happy Sons in a World Filled with Toxic Masculinity",
@@ -7208,24 +7172,6 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://m.media-amazon.com/images/I/71bc6tfx8RS._UF1000,1000_QL80_.jpg"
-		},
-		{
-			"title": "Refusing to Be a Man: Essays on Social Justice",
-			"type": "Nonfiction",
-			"year": 1989,
-			"rating": null,
-			"consumed": "",
-			"consumedYear": null,
-			"cover": "https://images.squarespace-cdn.com/content/5d77e56c1fc5e024160affa9/1608406808855-ER5YZ5Z5KKWPN9A9N18U/Stoltenberg+-+Refusing+to+Be+a+Man.jpg"
-		},
-		{
-			"title": "So What’s a Boy? Addressing Issues of Masculinity and Schooling",
-			"type": "Nonfiction",
-			"year": 2003,
-			"rating": null,
-			"consumed": "",
-			"consumedYear": null,
-			"cover": "https://images.squarespace-cdn.com/content/5d77e56c1fc5e024160affa9/1644702120660-FKYWX3OEXIZF1M9UFLR8/61qfqiHOx6L.jpg"
 		},
 		{
 			"title": "Stories for Boys Who Dare to Be Different: True Tales of Amazing Boys Who Changed the World Without Killing Dragons",
@@ -7253,15 +7199,6 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://images.squarespace-cdn.com/content/5d77e56c1fc5e024160affa9/1644774091637-4084PQ7PBXG0THI5BYQ5/437QARDYMAI6XFENDFDS42BVEE.jpg"
-		},
-		{
-			"title": "Toward a New Psychology of Gender: A Reader",
-			"type": "Nonfiction",
-			"year": 1997,
-			"rating": null,
-			"consumed": "",
-			"consumedYear": null,
-			"cover": "https://images.squarespace-cdn.com/content/5d77e56c1fc5e024160affa9/1608512841780-XCV1G2L6WO0HIAZOADHZ/51hGhvNpG0L.jpg"
 		},
 		{
 			"title": "We Real Cool: Black Men and Masculinity",
