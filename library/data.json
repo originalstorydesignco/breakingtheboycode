@@ -2,7 +2,7 @@
 	"items": [
 		{
 			"title": "A Monster Calls",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2011,
 			"rating": 5,
 			"consumed": "",
@@ -119,7 +119,7 @@
 		},
 		{
 			"title": "Crooked Kingdom",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2015,
 			"rating": 5,
 			"consumed": "",
@@ -281,7 +281,7 @@
 		},
 		{
 			"title": "Sadness Is a White Bird",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2018,
 			"rating": 5,
 			"consumed": "",
@@ -299,7 +299,7 @@
 		},
 		{
 			"title": "Six of Crows",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2015,
 			"rating": 5,
 			"consumed": "",
@@ -326,7 +326,7 @@
 		},
 		{
 			"title": "Stargirl",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2000,
 			"rating": 5,
 			"consumed": "",
@@ -335,7 +335,7 @@
 		},
 		{
 			"title": "The Body",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 1982,
 			"rating": 5,
 			"consumed": "",
@@ -344,7 +344,7 @@
 		},
 		{
 			"title": "The Burn Journals",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2004,
 			"rating": 5,
 			"consumed": "2026-12-13",
@@ -353,7 +353,7 @@
 		},
 		{
 			"title": "The Catcher in the Rye",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 1951,
 			"rating": 5,
 			"consumed": "2026-12-20",
@@ -416,7 +416,7 @@
 		},
 		{
 			"title": "We the Animals",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2011,
 			"rating": 5,
 			"consumed": "",
@@ -542,7 +542,7 @@
 		},
 		{
 			"title": "Airborn",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2004,
 			"rating": 4,
 			"consumed": "",
@@ -695,7 +695,7 @@
 		},
 		{
 			"title": "Bridge of Clay",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2018,
 			"rating": 4,
 			"consumed": "",
@@ -722,7 +722,7 @@
 		},
 		{
 			"title": "Challenger Deep",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2015,
 			"rating": 4,
 			"consumed": "",
@@ -875,7 +875,7 @@
 		},
 		{
 			"title": "Extremely Loud and Incredibly Close",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2005,
 			"rating": 4,
 			"consumed": "",
@@ -911,7 +911,7 @@
 		},
 		{
 			"title": "Golden Son",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2015,
 			"rating": 4,
 			"consumed": "",
@@ -1010,7 +1010,7 @@
 		},
 		{
 			"title": "I’ll Give You the Sun",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2014,
 			"rating": 4,
 			"consumed": "",
@@ -1028,7 +1028,7 @@
 		},
 		{
 			"title": "In Other Lands",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2017,
 			"rating": 4,
 			"consumed": "",
@@ -1055,7 +1055,7 @@
 		},
 		{
 			"title": "Jade City",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2017,
 			"rating": 4,
 			"consumed": "",
@@ -1064,7 +1064,7 @@
 		},
 		{
 			"title": "Jade Legacy",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2021,
 			"rating": 4,
 			"consumed": "",
@@ -1073,7 +1073,7 @@
 		},
 		{
 			"title": "Jade War",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2019,
 			"rating": 4,
 			"consumed": "",
@@ -1136,7 +1136,7 @@
 		},
 		{
 			"title": "Let’s Go Swimming on Doomsday",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2019,
 			"rating": 4,
 			"consumed": "",
@@ -1262,7 +1262,7 @@
 		},
 		{
 			"title": "Morning Star",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2016,
 			"rating": 4,
 			"consumed": "",
@@ -1280,7 +1280,7 @@
 		},
 		{
 			"title": "My Friends",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2025,
 			"rating": 4,
 			"consumed": "",
@@ -1325,7 +1325,7 @@
 		},
 		{
 			"title": "Prince of Thorns",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2011,
 			"rating": 4,
 			"consumed": "",
@@ -1361,7 +1361,7 @@
 		},
 		{
 			"title": "Rebound",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2018,
 			"rating": 4,
 			"consumed": "",
@@ -1415,7 +1415,7 @@
 		},
 		{
 			"title": "Skybreaker",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2005,
 			"rating": 4,
 			"consumed": "",
@@ -1514,7 +1514,7 @@
 		},
 		{
 			"title": "The Institute",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2019,
 			"rating": 4,
 			"consumed": "",
@@ -1532,7 +1532,7 @@
 		},
 		{
 			"title": "The Lesser Blessed",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 1996,
 			"rating": 4,
 			"consumed": "",
@@ -1541,7 +1541,7 @@
 		},
 		{
 			"title": "The Little Prince",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 1943,
 			"rating": 4,
 			"consumed": "",
@@ -1550,7 +1550,7 @@
 		},
 		{
 			"title": "The Long Walk",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 1979,
 			"rating": 4,
 			"consumed": "",
@@ -1559,7 +1559,7 @@
 		},
 		{
 			"title": "The Name of the Wind",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2007,
 			"rating": 4,
 			"consumed": "",
@@ -1586,7 +1586,7 @@
 		},
 		{
 			"title": "The Outsiders",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 1967,
 			"rating": 4,
 			"consumed": "",
@@ -1595,7 +1595,7 @@
 		},
 		{
 			"title": "The Perks of Being a Wallflower",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 1999,
 			"rating": 4,
 			"consumed": "",
@@ -1631,7 +1631,7 @@
 		},
 		{
 			"title": "The Rise of Renegade X",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2010,
 			"rating": 4,
 			"consumed": "",
@@ -1640,7 +1640,7 @@
 		},
 		{
 			"title": "The Rivalry of Renegade X",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2020,
 			"rating": 4,
 			"consumed": "",
@@ -1685,7 +1685,7 @@
 		},
 		{
 			"title": "The Wise Man’s Fear",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2011,
 			"rating": 4,
 			"consumed": "",
@@ -1739,7 +1739,7 @@
 		},
 		{
 			"title": "Us Kids Know",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2017,
 			"rating": 4,
 			"consumed": "",
@@ -1784,7 +1784,7 @@
 		},
 		{
 			"title": "Where the World Ends",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2017,
 			"rating": 4,
 			"consumed": "",
@@ -1901,7 +1901,7 @@
 		},
 		{
 			"title": "Alan Cole is Not a Coward",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2017,
 			"rating": 3,
 			"consumed": "",
@@ -1928,7 +1928,7 @@
 		},
 		{
 			"title": "An Echo of Things to Come",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2017,
 			"rating": 3,
 			"consumed": "",
@@ -1937,7 +1937,7 @@
 		},
 		{
 			"title": "Aristotle and Dante Discover the Secrets of the Universe",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2012,
 			"rating": 3,
 			"consumed": "",
@@ -1982,7 +1982,7 @@
 		},
 		{
 			"title": "Barely Missing Everything",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2019,
 			"rating": 3,
 			"consumed": "",
@@ -2027,7 +2027,7 @@
 		},
 		{
 			"title": "Beyond the Horizon",
-			"type": "Short Film",
+			"type": "Film",
 			"year": 2019,
 			"rating": 3,
 			"consumed": "",
@@ -2072,7 +2072,7 @@
 		},
 		{
 			"title": "Boy, Everywhere",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2020,
 			"rating": 3,
 			"consumed": "",
@@ -2090,7 +2090,7 @@
 		},
 		{
 			"title": "Bridge to Terabithia",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 1977,
 			"rating": 3,
 			"consumed": "",
@@ -2099,7 +2099,7 @@
 		},
 		{
 			"title": "Brisingr",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2008,
 			"rating": 3,
 			"consumed": "",
@@ -2261,7 +2261,7 @@
 		},
 		{
 			"title": "Dear Martin",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2017,
 			"rating": 3,
 			"consumed": "",
@@ -2324,7 +2324,7 @@
 		},
 		{
 			"title": "Eldest",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2005,
 			"rating": 3,
 			"consumed": "",
@@ -2342,7 +2342,7 @@
 		},
 		{
 			"title": "Emperor of Thorns",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2013,
 			"rating": 3,
 			"consumed": "",
@@ -2360,7 +2360,7 @@
 		},
 		{
 			"title": "Ender’s Game",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 1985,
 			"rating": 3,
 			"consumed": "",
@@ -2369,7 +2369,7 @@
 		},
 		{
 			"title": "Ender’s Shadow",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 1999,
 			"rating": 3,
 			"consumed": "",
@@ -2378,7 +2378,7 @@
 		},
 		{
 			"title": "Eragon",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2002,
 			"rating": 3,
 			"consumed": "",
@@ -2432,7 +2432,7 @@
 		},
 		{
 			"title": "Fire Song",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2018,
 			"rating": 3,
 			"consumed": "",
@@ -2468,7 +2468,7 @@
 		},
 		{
 			"title": "Freak the Mighty",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 1993,
 			"rating": 3,
 			"consumed": "",
@@ -2522,7 +2522,7 @@
 		},
 		{
 			"title": "Gracefully Grayson",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2014,
 			"rating": 3,
 			"consumed": "",
@@ -2531,7 +2531,7 @@
 		},
 		{
 			"title": "Handsome & Majestic",
-			"type": "Short Film",
+			"type": "Nonfiction",
 			"year": 2016,
 			"rating": 3,
 			"consumed": "",
@@ -2621,7 +2621,7 @@
 		},
 		{
 			"title": "Holes",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 1998,
 			"rating": 3,
 			"consumed": "",
@@ -2639,7 +2639,7 @@
 		},
 		{
 			"title": "Hoot",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2002,
 			"rating": 3,
 			"consumed": "",
@@ -2648,7 +2648,7 @@
 		},
 		{
 			"title": "How to Be Remy Cameron",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2019,
 			"rating": 3,
 			"consumed": "",
@@ -2675,7 +2675,7 @@
 		},
 		{
 			"title": "Icarus",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2024,
 			"rating": 3,
 			"consumed": "",
@@ -2684,7 +2684,7 @@
 		},
 		{
 			"title": "Impossible Creatures",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2023,
 			"rating": 3,
 			"consumed": "",
@@ -2702,7 +2702,7 @@
 		},
 		{
 			"title": "Inheritance",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2011,
 			"rating": 3,
 			"consumed": "",
@@ -2720,7 +2720,7 @@
 		},
 		{
 			"title": "It",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 1986,
 			"rating": 3,
 			"consumed": "",
@@ -2837,7 +2837,7 @@
 		},
 		{
 			"title": "Jonathan and the Giant Eagle",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2021,
 			"rating": 3,
 			"consumed": "",
@@ -2846,7 +2846,7 @@
 		},
 		{
 			"title": "Julián Is a Mermaid",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2018,
 			"rating": 3,
 			"consumed": "",
@@ -2918,7 +2918,7 @@
 		},
 		{
 			"title": "King of Thorns",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2012,
 			"rating": 3,
 			"consumed": "",
@@ -2972,7 +2972,7 @@
 		},
 		{
 			"title": "Life of Pi",
-			"type": "Fiction",
+			"type": "Book",
 			"year": null,
 			"rating": 3,
 			"consumed": "",
@@ -2981,12 +2981,12 @@
 		},
 		{
 			"title": "Lions in the Corner",
-			"type": "Short Film",
+			"type": "Nonfiction",
 			"year": 2019,
 			"rating": 3,
 			"consumed": "",
 			"consumedYear": null,
-			"cover": "https://image.tmdb.org/t/p/w780/pHB4kc1LOzpX2JZ5XYnkhwZKL9z.jpg"
+			"cover": "https://images.mubicdn.net/images/artworks/605158/cache-605158-1686656625/images-original.png"
 		},
 		{
 			"title": "Little Men",
@@ -3035,7 +3035,7 @@
 		},
 		{
 			"title": "Love, Stargirl",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2007,
 			"rating": 3,
 			"consumed": "",
@@ -3116,7 +3116,7 @@
 		},
 		{
 			"title": "More Happy Than Not",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2015,
 			"rating": 3,
 			"consumed": "",
@@ -3224,7 +3224,7 @@
 		},
 		{
 			"title": "Nyxia",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2017,
 			"rating": 3,
 			"consumed": "",
@@ -3233,7 +3233,7 @@
 		},
 		{
 			"title": "Nyxia Unleashed",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2018,
 			"rating": 3,
 			"consumed": "",
@@ -3242,7 +3242,7 @@
 		},
 		{
 			"title": "Nyxia Uprising",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2019,
 			"rating": 3,
 			"consumed": "",
@@ -3251,7 +3251,7 @@
 		},
 		{
 			"title": "Oasis",
-			"type": "Short Film",
+			"type": "Nonfiction",
 			"year": 2022,
 			"rating": 3,
 			"consumed": "2026-03-09",
@@ -3314,7 +3314,7 @@
 		},
 		{
 			"title": "Patron Saints of Nothing",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2019,
 			"rating": 3,
 			"consumed": "",
@@ -3377,7 +3377,7 @@
 		},
 		{
 			"title": "Priest of Bones",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2018,
 			"rating": 3,
 			"consumed": "",
@@ -3386,7 +3386,7 @@
 		},
 		{
 			"title": "Priest of Crowns",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2022,
 			"rating": 3,
 			"consumed": "",
@@ -3395,7 +3395,7 @@
 		},
 		{
 			"title": "Priest of Gallows",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2021,
 			"rating": 3,
 			"consumed": "",
@@ -3404,7 +3404,7 @@
 		},
 		{
 			"title": "Priest of Lies",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2019,
 			"rating": 3,
 			"consumed": "",
@@ -3413,7 +3413,7 @@
 		},
 		{
 			"title": "Promise Boys",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2023,
 			"rating": 3,
 			"consumed": "",
@@ -3440,7 +3440,7 @@
 		},
 		{
 			"title": "Red Rising",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2014,
 			"rating": 3,
 			"consumed": "",
@@ -3449,7 +3449,7 @@
 		},
 		{
 			"title": "Red Seas Under Red Skies",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2007,
 			"rating": 3,
 			"consumed": "",
@@ -3467,7 +3467,7 @@
 		},
 		{
 			"title": "Retribution Falls",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2009,
 			"rating": 3,
 			"consumed": "",
@@ -3557,7 +3557,7 @@
 		},
 		{
 			"title": "Scythe",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2016,
 			"rating": 3,
 			"consumed": "",
@@ -3656,7 +3656,7 @@
 		},
 		{
 			"title": "Small Town Pride",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2022,
 			"rating": 3,
 			"consumed": "",
@@ -3746,7 +3746,7 @@
 		},
 		{
 			"title": "Starclimber",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2008,
 			"rating": 3,
 			"consumed": "",
@@ -3755,7 +3755,7 @@
 		},
 		{
 			"title": "Steelheart",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2013,
 			"rating": 3,
 			"consumed": "",
@@ -3791,7 +3791,7 @@
 		},
 		{
 			"title": "Sunrise on the Reaping",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2025,
 			"rating": 3,
 			"consumed": "",
@@ -3845,7 +3845,7 @@
 		},
 		{
 			"title": "The Absolutely True Diary of a Part-Time Indian",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2007,
 			"rating": 3,
 			"consumed": "",
@@ -3854,7 +3854,7 @@
 		},
 		{
 			"title": "The Ace of Skulls",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2013,
 			"rating": 3,
 			"consumed": "",
@@ -3890,7 +3890,7 @@
 		},
 		{
 			"title": "The Ballad of Songbirds and Snakes",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2020,
 			"rating": 3,
 			"consumed": "",
@@ -3899,7 +3899,7 @@
 		},
 		{
 			"title": "The Battle of the Labyrinth",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2008,
 			"rating": 3,
 			"consumed": "",
@@ -3908,7 +3908,7 @@
 		},
 		{
 			"title": "The Best at It",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2019,
 			"rating": 3,
 			"consumed": "",
@@ -3917,7 +3917,7 @@
 		},
 		{
 			"title": "The Betrayal of Renegade X",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2015,
 			"rating": 3,
 			"consumed": "",
@@ -3935,7 +3935,7 @@
 		},
 		{
 			"title": "The Black Lung Captain",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2010,
 			"rating": 3,
 			"consumed": "",
@@ -4016,7 +4016,7 @@
 		},
 		{
 			"title": "The Crossover",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2014,
 			"rating": 3,
 			"consumed": "",
@@ -4070,7 +4070,7 @@
 		},
 		{
 			"title": "The Giver",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 1993,
 			"rating": 3,
 			"consumed": "2026-12-23",
@@ -4133,7 +4133,7 @@
 		},
 		{
 			"title": "The Iron Jackal",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2011,
 			"rating": 3,
 			"consumed": "",
@@ -4178,7 +4178,7 @@
 		},
 		{
 			"title": "The Kite Runner",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2003,
 			"rating": 3,
 			"consumed": "",
@@ -4196,7 +4196,7 @@
 		},
 		{
 			"title": "The Last Olympian",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2009,
 			"rating": 3,
 			"consumed": "",
@@ -4214,7 +4214,7 @@
 		},
 		{
 			"title": "The Lies of Locke Lamora",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2006,
 			"rating": 3,
 			"consumed": "",
@@ -4232,7 +4232,7 @@
 		},
 		{
 			"title": "The Light of All That Falls",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2019,
 			"rating": 3,
 			"consumed": "",
@@ -4241,7 +4241,7 @@
 		},
 		{
 			"title": "The Lightning Thief",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2005,
 			"rating": 3,
 			"consumed": "",
@@ -4268,7 +4268,7 @@
 		},
 		{
 			"title": "The Maze Runner",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2009,
 			"rating": 3,
 			"consumed": "",
@@ -4277,7 +4277,7 @@
 		},
 		{
 			"title": "The Other Boy",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2016,
 			"rating": 3,
 			"consumed": "",
@@ -4304,7 +4304,7 @@
 		},
 		{
 			"title": "The Phobia of Renegade X",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2017,
 			"rating": 3,
 			"consumed": "",
@@ -4322,7 +4322,7 @@
 		},
 		{
 			"title": "The Republic of Thieves",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2013,
 			"rating": 3,
 			"consumed": "",
@@ -4331,7 +4331,7 @@
 		},
 		{
 			"title": "The Rest of Us Just Live Here",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2015,
 			"rating": 3,
 			"consumed": "",
@@ -4367,7 +4367,7 @@
 		},
 		{
 			"title": "The Sea of Monsters",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2006,
 			"rating": 3,
 			"consumed": "",
@@ -4376,7 +4376,7 @@
 		},
 		{
 			"title": "The Shadow of What Was Lost",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2014,
 			"rating": 3,
 			"consumed": "",
@@ -4430,7 +4430,7 @@
 		},
 		{
 			"title": "The Titan’s Curse",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2007,
 			"rating": 3,
 			"consumed": "",
@@ -4439,7 +4439,7 @@
 		},
 		{
 			"title": "The Toll",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2019,
 			"rating": 3,
 			"consumed": "",
@@ -4448,7 +4448,7 @@
 		},
 		{
 			"title": "The Trials of Renegade X",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2013,
 			"rating": 3,
 			"consumed": "",
@@ -4484,7 +4484,7 @@
 		},
 		{
 			"title": "The Whispers",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2019,
 			"rating": 3,
 			"consumed": "",
@@ -4511,7 +4511,7 @@
 		},
 		{
 			"title": "Thunderhead",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2018,
 			"rating": 3,
 			"consumed": "",
@@ -4556,7 +4556,7 @@
 		},
 		{
 			"title": "Two Boys Kissing",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2013,
 			"rating": 3,
 			"consumed": "",
@@ -4601,7 +4601,7 @@
 		},
 		{
 			"title": "Weekend Visits",
-			"type": "Short Film",
+			"type": "Nonfiction",
 			"year": 2024,
 			"rating": 3,
 			"consumed": "2026-12-13",
@@ -4628,7 +4628,7 @@
 		},
 		{
 			"title": "Where the Red Fern Grows",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 1961,
 			"rating": 3,
 			"consumed": "",
@@ -4646,7 +4646,7 @@
 		},
 		{
 			"title": "Wild Magnolias",
-			"type": "Short Film",
+			"type": "Nonfiction",
 			"year": 2022,
 			"rating": 3,
 			"consumed": "",
@@ -4673,7 +4673,7 @@
 		},
 		{
 			"title": "Wonder",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2012,
 			"rating": 3,
 			"consumed": "",
@@ -4898,7 +4898,7 @@
 		},
 		{
 			"title": "Any Way the Wind Blows",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2021,
 			"rating": 2,
 			"consumed": "",
@@ -4916,7 +4916,7 @@
 		},
 		{
 			"title": "Artemis Fowl",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2001,
 			"rating": 2,
 			"consumed": "",
@@ -5051,7 +5051,7 @@
 		},
 		{
 			"title": "Calamity",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2016,
 			"rating": 2,
 			"consumed": "",
@@ -5060,7 +5060,7 @@
 		},
 		{
 			"title": "Carry On",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2015,
 			"rating": 2,
 			"consumed": "",
@@ -5105,7 +5105,7 @@
 		},
 		{
 			"title": "Darius the Great Deserves Better",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2020,
 			"rating": 2,
 			"consumed": "",
@@ -5114,7 +5114,7 @@
 		},
 		{
 			"title": "Darius the Great Is Not Okay",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2018,
 			"rating": 2,
 			"consumed": "",
@@ -5231,7 +5231,7 @@
 		},
 		{
 			"title": "Firefight",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2015,
 			"rating": 2,
 			"consumed": "",
@@ -5339,7 +5339,7 @@
 		},
 		{
 			"title": "Hatchet",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 1987,
 			"rating": 2,
 			"consumed": "",
@@ -5393,7 +5393,7 @@
 		},
 		{
 			"title": "Hold",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2016,
 			"rating": 2,
 			"consumed": "",
@@ -5402,7 +5402,7 @@
 		},
 		{
 			"title": "I Am Number Four",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2010,
 			"rating": 2,
 			"consumed": "",
@@ -5474,7 +5474,7 @@
 		},
 		{
 			"title": "Jacob’s New Dress",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2014,
 			"rating": 2,
 			"consumed": "",
@@ -5807,7 +5807,7 @@
 		},
 		{
 			"title": "My Princess Boy",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2009,
 			"rating": 2,
 			"consumed": "",
@@ -5816,7 +5816,7 @@
 		},
 		{
 			"title": "NDDJ (Notre-Dame-du-Jambon)",
-			"type": "Short Film",
+			"type": "Nonfiction",
 			"year": 2022,
 			"rating": 2,
 			"consumed": "2026-11-27",
@@ -5852,7 +5852,7 @@
 		},
 		{
 			"title": "One Man Guy",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2014,
 			"rating": 2,
 			"consumed": "",
@@ -5861,7 +5861,7 @@
 		},
 		{
 			"title": "Openly Straight",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2013,
 			"rating": 2,
 			"consumed": "",
@@ -5933,7 +5933,7 @@
 		},
 		{
 			"title": "Primitives",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2022,
 			"rating": 2,
 			"consumed": "",
@@ -5942,7 +5942,7 @@
 		},
 		{
 			"title": "Prince & Knight",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2018,
 			"rating": 2,
 			"consumed": "",
@@ -5969,7 +5969,7 @@
 		},
 		{
 			"title": "Ready Player One",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2011,
 			"rating": 2,
 			"consumed": "",
@@ -6032,7 +6032,7 @@
 		},
 		{
 			"title": "Running With Lions",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2018,
 			"rating": 2,
 			"consumed": "",
@@ -6077,7 +6077,7 @@
 		},
 		{
 			"title": "Simon vs. the Homo Sapiens Agenda",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2015,
 			"rating": 2,
 			"consumed": "",
@@ -6104,7 +6104,7 @@
 		},
 		{
 			"title": "Somewhere Beyond the Sea",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2024,
 			"rating": 2,
 			"consumed": "",
@@ -6221,7 +6221,7 @@
 		},
 		{
 			"title": "The Bad Beginning",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 1999,
 			"rating": 2,
 			"consumed": "",
@@ -6239,7 +6239,7 @@
 		},
 		{
 			"title": "The Black Prism",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2010,
 			"rating": 2,
 			"consumed": "",
@@ -6248,7 +6248,7 @@
 		},
 		{
 			"title": "The Blinding Knife",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2012,
 			"rating": 2,
 			"consumed": "",
@@ -6257,7 +6257,7 @@
 		},
 		{
 			"title": "The Blood Mirror",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2014,
 			"rating": 2,
 			"consumed": "",
@@ -6266,7 +6266,7 @@
 		},
 		{
 			"title": "The Broken Eye",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2014,
 			"rating": 2,
 			"consumed": "",
@@ -6275,7 +6275,7 @@
 		},
 		{
 			"title": "The Burning White",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2019,
 			"rating": 2,
 			"consumed": "",
@@ -6311,7 +6311,7 @@
 		},
 		{
 			"title": "The Death Cure",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2011,
 			"rating": 2,
 			"consumed": "",
@@ -6338,7 +6338,7 @@
 		},
 		{
 			"title": "The Extraordinaries",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2020,
 			"rating": 2,
 			"consumed": "",
@@ -6356,7 +6356,7 @@
 		},
 		{
 			"title": "The House in the Cerulean Sea",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2020,
 			"rating": 2,
 			"consumed": "",
@@ -6419,7 +6419,7 @@
 		},
 		{
 			"title": "The Novice",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2015,
 			"rating": 2,
 			"consumed": "",
@@ -6437,7 +6437,7 @@
 		},
 		{
 			"title": "The Past and Other Things That Should Stay Buried",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2019,
 			"rating": 2,
 			"consumed": "",
@@ -6455,7 +6455,7 @@
 		},
 		{
 			"title": "The Scorch Trials",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2010,
 			"rating": 2,
 			"consumed": "",
@@ -6464,7 +6464,7 @@
 		},
 		{
 			"title": "The Strange Fascinations of Noah Hypnotik",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2018,
 			"rating": 2,
 			"consumed": "",
@@ -6500,7 +6500,7 @@
 		},
 		{
 			"title": "The Vigilante Poets of Selwyn Academy",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2014,
 			"rating": 2,
 			"consumed": "",
@@ -6626,7 +6626,7 @@
 		},
 		{
 			"title": "Wayward Son",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2019,
 			"rating": 2,
 			"consumed": "",
@@ -6680,7 +6680,7 @@
 		},
 		{
 			"title": "Will Grayson, Will Grayson",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2010,
 			"rating": 2,
 			"consumed": "",
@@ -6725,7 +6725,7 @@
 		},
 		{
 			"title": "Ziggy, Stardust and Me",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2019,
 			"rating": 2,
 			"consumed": "",
@@ -6770,7 +6770,7 @@
 		},
 		{
 			"title": "Autoboyography",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2017,
 			"rating": 1,
 			"consumed": "",
@@ -6860,7 +6860,7 @@
 		},
 		{
 			"title": "Grasshopper Jungle",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2014,
 			"rating": 1,
 			"consumed": "",
@@ -6932,7 +6932,7 @@
 		},
 		{
 			"title": "Release",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2017,
 			"rating": 1,
 			"consumed": "",
@@ -6977,7 +6977,7 @@
 		},
 		{
 			"title": "The Boy I Am",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2021,
 			"rating": 1,
 			"consumed": "",
@@ -6995,7 +6995,7 @@
 		},
 		{
 			"title": "The Fascinators",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2020,
 			"rating": 1,
 			"consumed": "",
@@ -7013,7 +7013,7 @@
 		},
 		{
 			"title": "The Gravity of Us",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2020,
 			"rating": 1,
 			"consumed": "",
@@ -7040,7 +7040,7 @@
 		},
 		{
 			"title": "The Ruins of Gorlan",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2004,
 			"rating": 1,
 			"consumed": "",
@@ -7067,7 +7067,7 @@
 		},
 		{
 			"title": "The Thief",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 1996,
 			"rating": 1,
 			"consumed": "",
@@ -7076,7 +7076,7 @@
 		},
 		{
 			"title": "We Are Totally Normal",
-			"type": "Fiction",
+			"type": "Book",
 			"year": 2020,
 			"rating": 1,
 			"consumed": "",
