@@ -2242,6 +2242,15 @@
 			"cover": "https://image.tmdb.org/t/p/w780/m3IJum2fBtkHG1zfF4aia2PhiLL.jpg"
 		},
 		{
+			"title": "Cyberpunk: Edgerunners",
+			"type": "Show",
+			"year": 2022,
+			"rating": 3,
+			"consumed": "2026-12-22",
+			"consumedYear": 2026,
+			"cover": "https://m.media-amazon.com/images/I/71OeoFoXILL._AC_UF894,1000_QL80_.jpg"
+		},
+		{
 			"title": "Dayveon",
 			"type": "Film",
 			"year": 2017,
@@ -3023,6 +3032,15 @@
 			"consumed": "",
 			"consumedYear": null,
 			"cover": "https://image.tmdb.org/t/p/w780/fBr7azevs9QLpt71UUkiVAHtD22.jpg"
+		},
+		{
+			"title": "Love, Stargirl",
+			"type": "Fiction",
+			"year": 2007,
+			"rating": 3,
+			"consumed": "",
+			"consumedYear": null,
+			"cover": "https://www.indigo.ca/cdn/shop/files/1_2876790f-8b01-4a72-8e5f-d508967de014.jpg?v=1764384572"
 		},
 		{
 			"title": "Low Tide",
@@ -4049,6 +4067,15 @@
 			"consumed": "2026-03-25",
 			"consumedYear": 2026,
 			"cover": "https://m.media-amazon.com/images/M/MV5BNWIyYWU1ZTEtOGE4YS00ZWU3LWFiYjUtY2M1MmFjYmZiOWIzXkEyXkFqcGc@._V1_.jpg"
+		},
+		{
+			"title": "The Giver",
+			"type": "Fiction",
+			"year": 1993,
+			"rating": 3,
+			"consumed": "2026-12-23",
+			"consumedYear": 2026,
+			"cover": "https://m.media-amazon.com/images/I/810L4BV3HrL._AC_UF1000,1000_QL80_.jpg"
 		},
 		{
 			"title": "The Goldfinch",
