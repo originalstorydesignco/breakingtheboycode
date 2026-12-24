@@ -17,20 +17,21 @@
 		'Film': '../films/',
 		'Short Film': '../films/',
 		'Show': '../films/',
-		'Fiction': '../books/',
+		'Book': '../books/',
 		'Nonfiction': 'https://nextgenmen.ca/library'
 	};
 
-	var TYPE_ORDER = ['Film', 'Short Film', 'Show', 'Fiction', 'Nonfiction'];
+	var TYPE_ORDER = ['Film', 'Short Film', 'Show', 'Book', 'Nonfiction'];
 	var items = [];
 	var state = { type: '', rating: '', year: '', consumed: '', sort: 'rating' };
 
-	// Filters live in the URL so a filtered view can be shared, e.g. ?type=Fiction&rating=4
+	// Filters live in the URL so a filtered view can be shared, e.g. ?type=Book&rating=4
 	function readURL() {
 		var params = new URLSearchParams(location.search);
 		Object.keys(state).forEach(function (key) {
 			if (params.has(key)) state[key] = params.get(key);
 		});
+		if (state.type === 'Fiction' || state.type === 'Books') state.type = 'Book'; // keep old shared links working
 	}
 
 	function writeURL() {
@@ -161,6 +162,7 @@
 		.then(function (data) {
 			items = (data.items || []).map(function (i) {
 				if (i.type === 'Series' || i.type === 'Shows') i.type = 'Show'; // older names
+				if (i.type === 'Fiction' || i.type === 'Books') i.type = 'Book'; // Notion tag is Books, once Fiction
 				return i;
 			});
 			fillSelect(yearSel, uniqueDesc('year'));
