@@ -141,6 +141,9 @@
 		var curated = CURATED[state.type];
 		curatedEl.hidden = !curated;
 		if (curated) curatedEl.href = curated;
+		// Nonfiction's list is on the Next Gen Men site, so it opens in a new tab
+		curatedEl.target = state.type === 'Nonfiction' ? '_blank' : '';
+		curatedEl.rel = state.type === 'Nonfiction' ? 'noopener' : '';
 	}
 
 	function update() {
